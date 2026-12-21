@@ -865,6 +865,426 @@
       "answer": "era",
       "pt": "Era tão grande a força das evidências que o grupo mudou de posição.",
       "id": "ig101"
+    },
+    {
+      "id": "ig102",
+      "level": "a1",
+      "prompt": "Completa: Noi ___ a scuola.",
+      "options": [
+        "andiamo",
+        "va",
+        "vado"
+      ],
+      "answer": "andiamo",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig103",
+      "level": "a1",
+      "prompt": "Scegli l’articolo: ___ amica.",
+      "options": [
+        "un’",
+        "uno",
+        "il"
+      ],
+      "answer": "un’",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig104",
+      "level": "a1",
+      "prompt": "Completa: Marco ___ italiano.",
+      "options": [
+        "è",
+        "sono",
+        "sei"
+      ],
+      "answer": "è",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig105",
+      "level": "a1",
+      "prompt": "Scegli il possessivo: Questa è ___ casa.",
+      "options": [
+        "mia",
+        "me",
+        "io"
+      ],
+      "answer": "mia",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig106",
+      "level": "a1",
+      "prompt": "Completa: Loro ___ due fratelli.",
+      "options": [
+        "hanno",
+        "ha",
+        "ho"
+      ],
+      "answer": "hanno",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig107",
+      "level": "a1",
+      "prompt": "Scegli la forma negativa: Io ___ bevo caffè.",
+      "options": [
+        "non",
+        "no",
+        "mai non"
+      ],
+      "answer": "non",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig108",
+      "level": "a1",
+      "prompt": "Completa: Tu ___ molto gentile.",
+      "options": [
+        "sei",
+        "è",
+        "sono"
+      ],
+      "answer": "sei",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig109",
+      "level": "a2",
+      "prompt": "Completa: Abito qui ___ tre anni.",
+      "options": [
+        "da",
+        "per",
+        "in"
+      ],
+      "answer": "da",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig110",
+      "level": "a2",
+      "prompt": "Scegli il passato prossimo di “vedere”.",
+      "options": [
+        "ho visto",
+        "sono veduto",
+        "avevo vedere"
+      ],
+      "answer": "ho visto",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig111",
+      "level": "a2",
+      "prompt": "Completa: Non c’è ___ pane.",
+      "options": [
+        "più",
+        "molti",
+        "nessuna"
+      ],
+      "answer": "più",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig112",
+      "level": "a2",
+      "prompt": "Scegli il comparativo corretto: Questo libro è ___ interessante.",
+      "options": [
+        "più",
+        "molto di",
+        "il più che"
+      ],
+      "answer": "più",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig113",
+      "level": "a2",
+      "prompt": "Completa: Domani ___ a trovare Anna.",
+      "options": [
+        "andrò",
+        "andavo",
+        "sono andato"
+      ],
+      "answer": "andrò",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig114",
+      "level": "a2",
+      "prompt": "Scegli l’avverbio: Parla ___.",
+      "options": [
+        "lentamente",
+        "lento",
+        "lente"
+      ],
+      "answer": "lentamente",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig115",
+      "level": "a2",
+      "prompt": "Completa: ___ studiare ogni giorno.",
+      "options": [
+        "Devo",
+        "Ho",
+        "Sono"
+      ],
+      "answer": "Devo",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig116",
+      "level": "b1",
+      "prompt": "Completa: Se piove, ___ a casa.",
+      "options": [
+        "resteremo",
+        "resteremmo ieri",
+        "restando"
+      ],
+      "answer": "resteremo",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig117",
+      "level": "b1",
+      "prompt": "Scegli il discorso indiretto: “Sono stanco”, disse Luca.",
+      "options": [
+        "Luca disse che era stanco.",
+        "Luca disse sono stanco.",
+        "Luca ha detto che stanco."
+      ],
+      "answer": "Luca disse che era stanco.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig118",
+      "level": "b1",
+      "prompt": "Completa: È il collega ___ ti ho parlato.",
+      "options": [
+        "di cui",
+        "che cosa",
+        "dove"
+      ],
+      "answer": "di cui",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig119",
+      "level": "b1",
+      "prompt": "Scegli la forma corretta: Evita di ___ tardi.",
+      "options": [
+        "arrivare",
+        "arrivando",
+        "arriva"
+      ],
+      "answer": "arrivare",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig120",
+      "level": "b1",
+      "prompt": "Completa: Vorrei che tu ___ più tempo.",
+      "options": [
+        "avessi",
+        "hai",
+        "avrai"
+      ],
+      "answer": "avessi",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig121",
+      "level": "b1",
+      "prompt": "Scegli il tempo corretto: Ti ___ da un’ora.",
+      "options": [
+        "aspetto",
+        "sto aspettato",
+        "aspetto da ieri"
+      ],
+      "answer": "aspetto",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig122",
+      "level": "b1",
+      "prompt": "Completa: La stanza ha bisogno di essere ___.",
+      "options": [
+        "pulita",
+        "pulire",
+        "pulendo"
+      ],
+      "answer": "pulita",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig123",
+      "level": "b2",
+      "prompt": "Completa: I risultati sono coerenti ___ le ricerche precedenti.",
+      "options": [
+        "con",
+        "a",
+        "da"
+      ],
+      "answer": "con",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig124",
+      "level": "b2",
+      "prompt": "Scegli la costruzione corretta: Solo allora ___ la portata del problema.",
+      "options": [
+        "ci rendemmo conto",
+        "noi rendiamo conto",
+        "rendiamo noi conto"
+      ],
+      "answer": "ci rendemmo conto",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig125",
+      "level": "b2",
+      "prompt": "Completa: La proposta, ___ attuazione è stata rinviata, resta controversa.",
+      "options": [
+        "la cui",
+        "che",
+        "chi"
+      ],
+      "answer": "la cui",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig126",
+      "level": "b2",
+      "prompt": "Scegli la forma corretta: I dati sembrano ___ l’ipotesi.",
+      "options": [
+        "sostenere",
+        "sostenendo di",
+        "sostengono a"
+      ],
+      "answer": "sostenere",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig127",
+      "level": "b2",
+      "prompt": "Completa: Se i rischi fossero stati valutati, la perdita ___ evitata.",
+      "options": [
+        "sarebbe stata",
+        "sarà",
+        "è stata"
+      ],
+      "answer": "sarebbe stata",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig128",
+      "level": "b2",
+      "prompt": "Scegli il connettivo: ___ i costi, il progetto è proseguito.",
+      "options": [
+        "Nonostante",
+        "Sebbene di",
+        "Perché"
+      ],
+      "answer": "Nonostante",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig129",
+      "level": "b2",
+      "prompt": "Completa: Il rapporto propone misure ___ migliorare l’accesso.",
+      "options": [
+        "volte a",
+        "che di",
+        "perché di"
+      ],
+      "answer": "volte a",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig130",
+      "level": "c1",
+      "prompt": "Completa: Le prove sono tutt’altro che ___; servono ulteriori verifiche.",
+      "options": [
+        "conclusive",
+        "concluse",
+        "conclusione"
+      ],
+      "answer": "conclusive",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig131",
+      "level": "c1",
+      "prompt": "Scegli il congiuntivo: È fondamentale che l’ente ___ indipendente.",
+      "options": [
+        "rimanga",
+        "rimane",
+        "rimarrà"
+      ],
+      "answer": "rimanga",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig132",
+      "level": "c1",
+      "prompt": "Completa: Nessuno ___ che l’ipotesi sarebbe stata smentita.",
+      "options": [
+        "immaginava",
+        "immaginano",
+        "ha immaginare"
+      ],
+      "answer": "immaginava",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig133",
+      "level": "c1",
+      "prompt": "Scegli la forma corretta: I risultati sono ___ con il meccanismo proposto.",
+      "options": [
+        "compatibili",
+        "competenti",
+        "compiuti"
+      ],
+      "answer": "compatibili",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig134",
+      "level": "c1",
+      "prompt": "Completa: Se il campione fosse più ampio, la stima ___ più precisa.",
+      "options": [
+        "sarebbe",
+        "sarà stata",
+        "è"
+      ],
+      "answer": "sarebbe",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig135",
+      "level": "c1",
+      "prompt": "Scegli la costruzione corretta: Non appena ___ la misura, sono emerse critiche.",
+      "options": [
+        "fu annunciata",
+        "la misura annunciava",
+        "annunciando"
+      ],
+      "answer": "fu annunciata",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "ig136",
+      "level": "c1",
+      "prompt": "Completa: L’argomento è convincente, ___ restino alcuni limiti.",
+      "options": [
+        "sebbene",
+        "nonostante che",
+        "perché di"
+      ],
+      "answer": "sebbene",
+      "pt": "Escolha a formulação correta para a situação apresentada."
     }
   ]
 }

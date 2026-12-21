@@ -589,6 +589,251 @@
       "emoji": "🔄",
       "pt": "mudança de paradigma",
       "id": "iv113"
+    },
+    {
+      "id": "iv114",
+      "level": "a1",
+      "word": "piatto",
+      "emoji": "🍽️",
+      "pt": "prato"
+    },
+    {
+      "id": "iv115",
+      "level": "a1",
+      "word": "cucchiaio",
+      "emoji": "🥄",
+      "pt": "colher"
+    },
+    {
+      "id": "iv116",
+      "level": "a1",
+      "word": "calzino",
+      "emoji": "🧦",
+      "pt": "meia"
+    },
+    {
+      "id": "iv117",
+      "level": "a1",
+      "word": "porta",
+      "emoji": "🚪",
+      "pt": "porta"
+    },
+    {
+      "id": "iv118",
+      "level": "a1",
+      "word": "succo",
+      "emoji": "🧃",
+      "pt": "suco"
+    },
+    {
+      "id": "iv119",
+      "level": "a1",
+      "word": "nonna",
+      "emoji": "👵",
+      "pt": "avó"
+    },
+    {
+      "id": "iv120",
+      "level": "a1",
+      "word": "pioggia",
+      "emoji": "🌧️",
+      "pt": "chuva"
+    },
+    {
+      "id": "iv121",
+      "level": "a2",
+      "word": "biglietto",
+      "emoji": "🎟️",
+      "pt": "bilhete"
+    },
+    {
+      "id": "iv122",
+      "level": "a2",
+      "word": "panetteria",
+      "emoji": "🥖",
+      "pt": "padaria"
+    },
+    {
+      "id": "iv123",
+      "level": "a2",
+      "word": "prendere in prestito",
+      "emoji": "🤲",
+      "pt": "pegar emprestado"
+    },
+    {
+      "id": "iv124",
+      "level": "a2",
+      "word": "quasi",
+      "emoji": "⏳",
+      "pt": "quase"
+    },
+    {
+      "id": "iv125",
+      "level": "a2",
+      "word": "appuntamento",
+      "emoji": "📅",
+      "pt": "compromisso"
+    },
+    {
+      "id": "iv126",
+      "level": "a2",
+      "word": "comodo",
+      "emoji": "🛋️",
+      "pt": "confortável"
+    },
+    {
+      "id": "iv127",
+      "level": "a2",
+      "word": "vicino",
+      "emoji": "🏘️",
+      "pt": "vizinho"
+    },
+    {
+      "id": "iv128",
+      "level": "b1",
+      "word": "scadenza",
+      "emoji": "⏰",
+      "pt": "prazo"
+    },
+    {
+      "id": "iv129",
+      "level": "b1",
+      "word": "fiducia",
+      "emoji": "💪",
+      "pt": "confiança"
+    },
+    {
+      "id": "iv130",
+      "level": "b1",
+      "word": "miglioramento",
+      "emoji": "📈",
+      "pt": "melhoria"
+    },
+    {
+      "id": "iv131",
+      "level": "b1",
+      "word": "pendolarismo",
+      "emoji": "🚌",
+      "pt": "deslocamento diário"
+    },
+    {
+      "id": "iv132",
+      "level": "b1",
+      "word": "sondaggio",
+      "emoji": "📋",
+      "pt": "pesquisa de opinião"
+    },
+    {
+      "id": "iv133",
+      "level": "b1",
+      "word": "spreco",
+      "emoji": "♻️",
+      "pt": "desperdício"
+    },
+    {
+      "id": "iv134",
+      "level": "b1",
+      "word": "requisito",
+      "emoji": "📝",
+      "pt": "requisito"
+    },
+    {
+      "id": "iv135",
+      "level": "b2",
+      "word": "compromesso",
+      "emoji": "⚖️",
+      "pt": "trade-off"
+    },
+    {
+      "id": "iv136",
+      "level": "b2",
+      "word": "produttività",
+      "emoji": "🏭",
+      "pt": "produtividade"
+    },
+    {
+      "id": "iv137",
+      "level": "b2",
+      "word": "portatore di interesse",
+      "emoji": "👥",
+      "pt": "parte interessada"
+    },
+    {
+      "id": "iv138",
+      "level": "b2",
+      "word": "infrastruttura",
+      "emoji": "🌉",
+      "pt": "infraestrutura"
+    },
+    {
+      "id": "iv139",
+      "level": "b2",
+      "word": "trasparenza",
+      "emoji": "🔎",
+      "pt": "transparência"
+    },
+    {
+      "id": "iv140",
+      "level": "b2",
+      "word": "politica monetaria",
+      "emoji": "🏦",
+      "pt": "política monetária"
+    },
+    {
+      "id": "iv141",
+      "level": "b2",
+      "word": "biodiversità",
+      "emoji": "🦋",
+      "pt": "biodiversidade"
+    },
+    {
+      "id": "iv142",
+      "level": "c1",
+      "word": "responsabilità istituzionale",
+      "emoji": "⚖️",
+      "pt": "responsabilização institucional"
+    },
+    {
+      "id": "iv143",
+      "level": "c1",
+      "word": "capacità istituzionale",
+      "emoji": "🏛️",
+      "pt": "capacidade institucional"
+    },
+    {
+      "id": "iv144",
+      "level": "c1",
+      "word": "cattura regolatoria",
+      "emoji": "🧲",
+      "pt": "captura regulatória"
+    },
+    {
+      "id": "iv145",
+      "level": "c1",
+      "word": "controfattuale",
+      "emoji": "🔬",
+      "pt": "contrafactual"
+    },
+    {
+      "id": "iv146",
+      "level": "c1",
+      "word": "dipendenza dal percorso",
+      "emoji": "🛤️",
+      "pt": "dependência da trajetória"
+    },
+    {
+      "id": "iv147",
+      "level": "c1",
+      "word": "effetti distributivi",
+      "emoji": "📊",
+      "pt": "efeitos distributivos"
+    },
+    {
+      "id": "iv148",
+      "level": "c1",
+      "word": "incertezza epistemica",
+      "emoji": "❓",
+      "pt": "incerteza epistêmica"
     }
   ]
 }

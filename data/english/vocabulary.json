@@ -1,0 +1,234 @@
+{
+  "language": "en",
+  "module": "vocabulary",
+  "questions": [
+    {
+      "id": "v01",
+      "level": "a1",
+      "word": "apple",
+      "emoji": "🍎"
+    },
+    {
+      "id": "v02",
+      "level": "a1",
+      "word": "cat",
+      "emoji": "🐱"
+    },
+    {
+      "id": "v03",
+      "level": "a1",
+      "word": "dog",
+      "emoji": "🐶"
+    },
+    {
+      "id": "v04",
+      "level": "a1",
+      "word": "sun",
+      "emoji": "☀️"
+    },
+    {
+      "id": "v05",
+      "level": "a1",
+      "word": "book",
+      "emoji": "📘"
+    },
+    {
+      "id": "v06",
+      "level": "a1",
+      "word": "ball",
+      "emoji": "⚽"
+    },
+    {
+      "id": "v07",
+      "level": "a1",
+      "word": "milk",
+      "emoji": "🥛"
+    },
+    {
+      "id": "v08",
+      "level": "a1",
+      "word": "fish",
+      "emoji": "🐟"
+    },
+    {
+      "id": "v09",
+      "level": "a1",
+      "word": "house",
+      "emoji": "🏠"
+    },
+    {
+      "id": "v10",
+      "level": "a1",
+      "word": "tree",
+      "emoji": "🌳"
+    },
+    {
+      "id": "v11",
+      "level": "a2",
+      "word": "window",
+      "emoji": "🪟"
+    },
+    {
+      "id": "v12",
+      "level": "a2",
+      "word": "flower",
+      "emoji": "🌼"
+    },
+    {
+      "id": "v13",
+      "level": "a2",
+      "word": "rabbit",
+      "emoji": "🐰"
+    },
+    {
+      "id": "v14",
+      "level": "a2",
+      "word": "bread",
+      "emoji": "🍞"
+    },
+    {
+      "id": "v15",
+      "level": "a2",
+      "word": "school",
+      "emoji": "🏫"
+    },
+    {
+      "id": "v16",
+      "level": "a2",
+      "word": "cloud",
+      "emoji": "☁️"
+    },
+    {
+      "id": "v17",
+      "level": "a2",
+      "word": "yellow",
+      "emoji": "🟡"
+    },
+    {
+      "id": "v18",
+      "level": "a2",
+      "word": "sister",
+      "emoji": "👧"
+    },
+    {
+      "id": "v19",
+      "level": "a2",
+      "word": "pencil",
+      "emoji": "✏️"
+    },
+    {
+      "id": "v20",
+      "level": "a2",
+      "word": "garden",
+      "emoji": "🌷"
+    },
+    {
+      "id": "v21",
+      "level": "b1",
+      "word": "butterfly",
+      "emoji": "🦋"
+    },
+    {
+      "id": "v22",
+      "level": "b1",
+      "word": "breakfast",
+      "emoji": "🥣"
+    },
+    {
+      "id": "v23",
+      "level": "b1",
+      "word": "elephant",
+      "emoji": "🐘"
+    },
+    {
+      "id": "v24",
+      "level": "b1",
+      "word": "airplane",
+      "emoji": "✈️"
+    },
+    {
+      "id": "v25",
+      "level": "b1",
+      "word": "rainbow",
+      "emoji": "🌈"
+    },
+    {
+      "id": "v26",
+      "level": "b1",
+      "word": "kitchen",
+      "emoji": "🍽️"
+    },
+    {
+      "id": "v27",
+      "level": "b1",
+      "word": "beautiful",
+      "emoji": "🌺"
+    },
+    {
+      "id": "v28",
+      "level": "b1",
+      "word": "birthday",
+      "emoji": "🎂"
+    },
+    {
+      "id": "v29",
+      "level": "b1",
+      "word": "computer",
+      "emoji": "💻"
+    },
+    {
+      "id": "v30",
+      "level": "b1",
+      "word": "mountain",
+      "emoji": "⛰️"
+    },
+    {
+      "id": "v31",
+      "level": "b2",
+      "word": "achievement",
+      "emoji": "🏆"
+    },
+    {
+      "id": "v32",
+      "level": "b2",
+      "word": "environment",
+      "emoji": "🌍"
+    },
+    {
+      "id": "v33",
+      "level": "b2",
+      "word": "opportunity",
+      "emoji": "🚪"
+    },
+    {
+      "id": "v34",
+      "level": "b2",
+      "word": "responsibility",
+      "emoji": "🧭"
+    },
+    {
+      "id": "v35",
+      "level": "c1",
+      "word": "perseverance",
+      "emoji": "🧗"
+    },
+    {
+      "id": "v36",
+      "level": "c1",
+      "word": "awareness",
+      "emoji": "💡"
+    },
+    {
+      "id": "v37",
+      "level": "c1",
+      "word": "sustainability",
+      "emoji": "♻️"
+    },
+    {
+      "id": "v38",
+      "level": "c1",
+      "word": "consequence",
+      "emoji": "🔗"
+    }
+  ]
+}

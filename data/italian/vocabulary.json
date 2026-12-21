@@ -379,6 +379,216 @@
       "emoji": "🌍",
       "pt": "desenvolvimento sustentável",
       "id": "iv54"
+    },
+    {
+      "level": "a1",
+      "word": "pane",
+      "emoji": "🍞",
+      "pt": "pão",
+      "id": "iv55"
+    },
+    {
+      "level": "a1",
+      "word": "finestra",
+      "emoji": "🪟",
+      "pt": "janela",
+      "id": "iv57"
+    },
+    {
+      "level": "a1",
+      "word": "sedia",
+      "emoji": "🪑",
+      "pt": "cadeira",
+      "id": "iv59"
+    },
+    {
+      "level": "a1",
+      "word": "giardino",
+      "emoji": "🌷",
+      "pt": "jardim",
+      "id": "iv61"
+    },
+    {
+      "level": "a1",
+      "word": "latte",
+      "emoji": "🥛",
+      "pt": "leite",
+      "id": "iv63"
+    },
+    {
+      "level": "a1",
+      "word": "scarpe",
+      "emoji": "👟",
+      "pt": "sapatos",
+      "id": "iv65"
+    },
+    {
+      "level": "a2",
+      "word": "appuntamento",
+      "emoji": "📅",
+      "pt": "compromisso",
+      "id": "iv67"
+    },
+    {
+      "level": "a2",
+      "word": "quartiere",
+      "emoji": "🏘️",
+      "pt": "bairro",
+      "id": "iv69"
+    },
+    {
+      "level": "a2",
+      "word": "ricevuta",
+      "emoji": "🧾",
+      "pt": "recibo",
+      "id": "iv71"
+    },
+    {
+      "level": "a2",
+      "word": "affollato",
+      "emoji": "🚶",
+      "pt": "lotado",
+      "id": "iv73"
+    },
+    {
+      "level": "a2",
+      "word": "bagaglio",
+      "emoji": "🧳",
+      "pt": "bagagem",
+      "id": "iv75"
+    },
+    {
+      "level": "a2",
+      "word": "migliorare",
+      "emoji": "📈",
+      "pt": "melhorar",
+      "id": "iv77"
+    },
+    {
+      "level": "b1",
+      "word": "affidabile",
+      "emoji": "🤝",
+      "pt": "confiável",
+      "id": "iv79"
+    },
+    {
+      "level": "b1",
+      "word": "sfida",
+      "emoji": "🧗",
+      "pt": "desafio",
+      "id": "iv81"
+    },
+    {
+      "level": "b1",
+      "word": "consapevolezza",
+      "emoji": "💡",
+      "pt": "consciência",
+      "id": "iv83"
+    },
+    {
+      "level": "b1",
+      "word": "risultato",
+      "emoji": "🏅",
+      "pt": "conquista",
+      "id": "iv85"
+    },
+    {
+      "level": "b1",
+      "word": "accessibile",
+      "emoji": "💶",
+      "pt": "acessível",
+      "id": "iv87"
+    },
+    {
+      "level": "b1",
+      "word": "influenza",
+      "emoji": "🧲",
+      "pt": "influência",
+      "id": "iv89"
+    },
+    {
+      "level": "b2",
+      "word": "responsabilità",
+      "emoji": "⚖️",
+      "pt": "responsabilidade",
+      "id": "iv91"
+    },
+    {
+      "level": "b2",
+      "word": "impronta di carbonio",
+      "emoji": "🌱",
+      "pt": "pegada de carbono",
+      "id": "iv93"
+    },
+    {
+      "level": "b2",
+      "word": "comportamento dei consumatori",
+      "emoji": "🛒",
+      "pt": "comportamento do consumidor",
+      "id": "iv95"
+    },
+    {
+      "level": "b2",
+      "word": "alfabetizzazione digitale",
+      "emoji": "💻",
+      "pt": "letramento digital",
+      "id": "iv97"
+    },
+    {
+      "level": "b2",
+      "word": "politica fiscale",
+      "emoji": "🏦",
+      "pt": "política fiscal",
+      "id": "iv99"
+    },
+    {
+      "level": "b2",
+      "word": "mobilità sociale",
+      "emoji": "🪜",
+      "pt": "mobilidade social",
+      "id": "iv101"
+    },
+    {
+      "level": "c1",
+      "word": "epistemologia",
+      "emoji": "📚",
+      "pt": "epistemologia",
+      "id": "iv103"
+    },
+    {
+      "level": "c1",
+      "word": "inerzia istituzionale",
+      "emoji": "🏛️",
+      "pt": "inércia institucional",
+      "id": "iv105"
+    },
+    {
+      "level": "c1",
+      "word": "distorsione del mercato",
+      "emoji": "📉",
+      "pt": "distorção de mercado",
+      "id": "iv107"
+    },
+    {
+      "level": "c1",
+      "word": "inferenza causale",
+      "emoji": "🔎",
+      "pt": "inferência causal",
+      "id": "iv109"
+    },
+    {
+      "level": "c1",
+      "word": "esternalità",
+      "emoji": "🌐",
+      "pt": "externalidade",
+      "id": "iv111"
+    },
+    {
+      "level": "c1",
+      "word": "cambiamento di paradigma",
+      "emoji": "🔄",
+      "pt": "mudança de paradigma",
+      "id": "iv113"
     }
   ]
 }

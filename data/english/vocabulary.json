@@ -325,6 +325,186 @@
       "word": "sustainable development",
       "emoji": "🌍",
       "id": "v54"
+    },
+    {
+      "level": "a1",
+      "word": "bread",
+      "emoji": "🍞",
+      "id": "v55"
+    },
+    {
+      "level": "a1",
+      "word": "window",
+      "emoji": "🪟",
+      "id": "v57"
+    },
+    {
+      "level": "a1",
+      "word": "chair",
+      "emoji": "🪑",
+      "id": "v59"
+    },
+    {
+      "level": "a1",
+      "word": "garden",
+      "emoji": "🌷",
+      "id": "v61"
+    },
+    {
+      "level": "a1",
+      "word": "milk",
+      "emoji": "🥛",
+      "id": "v63"
+    },
+    {
+      "level": "a1",
+      "word": "shoes",
+      "emoji": "👟",
+      "id": "v65"
+    },
+    {
+      "level": "a2",
+      "word": "appointment",
+      "emoji": "📅",
+      "id": "v67"
+    },
+    {
+      "level": "a2",
+      "word": "neighbourhood",
+      "emoji": "🏘️",
+      "id": "v69"
+    },
+    {
+      "level": "a2",
+      "word": "receipt",
+      "emoji": "🧾",
+      "id": "v71"
+    },
+    {
+      "level": "a2",
+      "word": "crowded",
+      "emoji": "🚶",
+      "id": "v73"
+    },
+    {
+      "level": "a2",
+      "word": "luggage",
+      "emoji": "🧳",
+      "id": "v75"
+    },
+    {
+      "level": "a2",
+      "word": "improve",
+      "emoji": "📈",
+      "id": "v77"
+    },
+    {
+      "level": "b1",
+      "word": "reliable",
+      "emoji": "🤝",
+      "id": "v79"
+    },
+    {
+      "level": "b1",
+      "word": "challenge",
+      "emoji": "🧗",
+      "id": "v81"
+    },
+    {
+      "level": "b1",
+      "word": "awareness",
+      "emoji": "💡",
+      "id": "v83"
+    },
+    {
+      "level": "b1",
+      "word": "achievement",
+      "emoji": "🏅",
+      "id": "v85"
+    },
+    {
+      "level": "b1",
+      "word": "affordable",
+      "emoji": "💶",
+      "id": "v87"
+    },
+    {
+      "level": "b1",
+      "word": "influence",
+      "emoji": "🧲",
+      "id": "v89"
+    },
+    {
+      "level": "b2",
+      "word": "accountability",
+      "emoji": "⚖️",
+      "id": "v91"
+    },
+    {
+      "level": "b2",
+      "word": "carbon footprint",
+      "emoji": "🌱",
+      "id": "v93"
+    },
+    {
+      "level": "b2",
+      "word": "consumer behaviour",
+      "emoji": "🛒",
+      "id": "v95"
+    },
+    {
+      "level": "b2",
+      "word": "digital literacy",
+      "emoji": "💻",
+      "id": "v97"
+    },
+    {
+      "level": "b2",
+      "word": "fiscal policy",
+      "emoji": "🏦",
+      "id": "v99"
+    },
+    {
+      "level": "b2",
+      "word": "social mobility",
+      "emoji": "🪜",
+      "id": "v101"
+    },
+    {
+      "level": "c1",
+      "word": "epistemology",
+      "emoji": "📚",
+      "id": "v103"
+    },
+    {
+      "level": "c1",
+      "word": "institutional inertia",
+      "emoji": "🏛️",
+      "id": "v105"
+    },
+    {
+      "level": "c1",
+      "word": "market distortion",
+      "emoji": "📉",
+      "id": "v107"
+    },
+    {
+      "level": "c1",
+      "word": "causal inference",
+      "emoji": "🔎",
+      "id": "v109"
+    },
+    {
+      "level": "c1",
+      "word": "externality",
+      "emoji": "🌐",
+      "id": "v111"
+    },
+    {
+      "level": "c1",
+      "word": "paradigm shift",
+      "emoji": "🔄",
+      "id": "v113"
     }
   ]
 }

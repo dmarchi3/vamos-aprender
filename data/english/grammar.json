@@ -794,6 +794,391 @@
       ],
       "answer": "was",
       "id": "g101"
+    },
+    {
+      "id": "g102",
+      "level": "a1",
+      "prompt": "Complete: They ___ at home.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "g103",
+      "level": "a1",
+      "prompt": "Choose the correct article: ___ orange.",
+      "options": [
+        "an",
+        "a",
+        "the"
+      ],
+      "answer": "an"
+    },
+    {
+      "id": "g104",
+      "level": "a1",
+      "prompt": "Complete: I have ___ sister.",
+      "options": [
+        "a",
+        "an",
+        "are"
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "g105",
+      "level": "a1",
+      "prompt": "Choose the correct possessive: This is ___ bag.",
+      "options": [
+        "my",
+        "me",
+        "I"
+      ],
+      "answer": "my"
+    },
+    {
+      "id": "g106",
+      "level": "a1",
+      "prompt": "Complete: The children ___ happy.",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "g107",
+      "level": "a1",
+      "prompt": "Choose the correct negative: He ___ swim.",
+      "options": [
+        "cannot",
+        "don't can",
+        "isn't can"
+      ],
+      "answer": "cannot"
+    },
+    {
+      "id": "g108",
+      "level": "a1",
+      "prompt": "Complete: We ___ breakfast at seven.",
+      "options": [
+        "eat",
+        "eats",
+        "eating"
+      ],
+      "answer": "eat"
+    },
+    {
+      "id": "g109",
+      "level": "a2",
+      "prompt": "Complete: She has lived here ___ 2020.",
+      "options": [
+        "since",
+        "for",
+        "during"
+      ],
+      "answer": "since"
+    },
+    {
+      "id": "g110",
+      "level": "a2",
+      "prompt": "Choose the past form of “buy”.",
+      "options": [
+        "bought",
+        "buyed",
+        "buys"
+      ],
+      "answer": "bought"
+    },
+    {
+      "id": "g111",
+      "level": "a2",
+      "prompt": "Complete: There isn't ___ milk left.",
+      "options": [
+        "any",
+        "some",
+        "many"
+      ],
+      "answer": "any"
+    },
+    {
+      "id": "g112",
+      "level": "a2",
+      "prompt": "Choose the correct comparative: This road is ___.",
+      "options": [
+        "narrower",
+        "more narrowest",
+        "narrow"
+      ],
+      "answer": "narrower"
+    },
+    {
+      "id": "g113",
+      "level": "a2",
+      "prompt": "Complete: I ___ visit my aunt tomorrow.",
+      "options": [
+        "am going to",
+        "went to",
+        "going"
+      ],
+      "answer": "am going to"
+    },
+    {
+      "id": "g114",
+      "level": "a2",
+      "prompt": "Choose the correct adverb: He speaks ___.",
+      "options": [
+        "quietly",
+        "quiet",
+        "quieter"
+      ],
+      "answer": "quietly"
+    },
+    {
+      "id": "g115",
+      "level": "a2",
+      "prompt": "Complete: You ___ wear a seat belt.",
+      "options": [
+        "must",
+        "might to",
+        "can to"
+      ],
+      "answer": "must"
+    },
+    {
+      "id": "g116",
+      "level": "b1",
+      "prompt": "Complete: If it rains, we ___ indoors.",
+      "options": [
+        "will stay",
+        "would stayed",
+        "staying"
+      ],
+      "answer": "will stay"
+    },
+    {
+      "id": "g117",
+      "level": "b1",
+      "prompt": "Choose the correct reported speech: “I am tired,” she said.",
+      "options": [
+        "She said she was tired.",
+        "She said I am tired.",
+        "She told she tired."
+      ],
+      "answer": "She said she was tired."
+    },
+    {
+      "id": "g118",
+      "level": "b1",
+      "prompt": "Complete: This is the book ___ I mentioned.",
+      "options": [
+        "that",
+        "who",
+        "where"
+      ],
+      "answer": "that"
+    },
+    {
+      "id": "g119",
+      "level": "b1",
+      "prompt": "Choose the correct gerund: He avoids ___ late.",
+      "options": [
+        "arriving",
+        "to arriving",
+        "arrive"
+      ],
+      "answer": "arriving"
+    },
+    {
+      "id": "g120",
+      "level": "b1",
+      "prompt": "Complete: I wish I ___ more free time.",
+      "options": [
+        "had",
+        "have",
+        "will have"
+      ],
+      "answer": "had"
+    },
+    {
+      "id": "g121",
+      "level": "b1",
+      "prompt": "Choose the correct tense: They ___ for two hours.",
+      "options": [
+        "have been waiting",
+        "are waited",
+        "wait since"
+      ],
+      "answer": "have been waiting"
+    },
+    {
+      "id": "g122",
+      "level": "b1",
+      "prompt": "Complete: The room needs ___.",
+      "options": [
+        "cleaning",
+        "clean",
+        "to cleaning"
+      ],
+      "answer": "cleaning"
+    },
+    {
+      "id": "g123",
+      "level": "b2",
+      "prompt": "Complete: The findings are consistent ___ earlier research.",
+      "options": [
+        "with",
+        "to",
+        "for"
+      ],
+      "answer": "with"
+    },
+    {
+      "id": "g124",
+      "level": "b2",
+      "prompt": "Choose the correct inversion: Only then ___ the scale of the problem.",
+      "options": [
+        "did we realise",
+        "we realised",
+        "realised we"
+      ],
+      "answer": "did we realise"
+    },
+    {
+      "id": "g125",
+      "level": "b2",
+      "prompt": "Complete: The policy, ___ implementation was delayed, remains controversial.",
+      "options": [
+        "whose",
+        "which",
+        "who"
+      ],
+      "answer": "whose"
+    },
+    {
+      "id": "g126",
+      "level": "b2",
+      "prompt": "Choose the correct form: The data appear ___ the hypothesis.",
+      "options": [
+        "to support",
+        "supporting to",
+        "support"
+      ],
+      "answer": "to support"
+    },
+    {
+      "id": "g127",
+      "level": "b2",
+      "prompt": "Complete: Had the risks been assessed, the loss ___ avoided.",
+      "options": [
+        "might have been",
+        "will be",
+        "might be"
+      ],
+      "answer": "might have been"
+    },
+    {
+      "id": "g128",
+      "level": "b2",
+      "prompt": "Choose the correct linker: ___ the costs, the project proceeded.",
+      "options": [
+        "Despite",
+        "Although",
+        "Nevertheless of"
+      ],
+      "answer": "Despite"
+    },
+    {
+      "id": "g129",
+      "level": "b2",
+      "prompt": "Complete: The report calls for measures ___ improve access.",
+      "options": [
+        "that would",
+        "what",
+        "whose"
+      ],
+      "answer": "that would"
+    },
+    {
+      "id": "g130",
+      "level": "c1",
+      "prompt": "Complete: The evidence is far from ___; further testing is needed.",
+      "options": [
+        "conclusive",
+        "concluded",
+        "conclusion"
+      ],
+      "answer": "conclusive"
+    },
+    {
+      "id": "g131",
+      "level": "c1",
+      "prompt": "Choose the correct subjunctive: It is vital that the agency ___ independent.",
+      "options": [
+        "remain",
+        "remains",
+        "remained"
+      ],
+      "answer": "remain"
+    },
+    {
+      "id": "g132",
+      "level": "c1",
+      "prompt": "Complete: Little ___ that the assumption would prove false.",
+      "options": [
+        "did they suspect",
+        "they suspected",
+        "suspected they"
+      ],
+      "answer": "did they suspect"
+    },
+    {
+      "id": "g133",
+      "level": "c1",
+      "prompt": "Choose the correct phrase: The results are ___ with the proposed mechanism.",
+      "options": [
+        "compatible",
+        "compatable",
+        "competing"
+      ],
+      "answer": "compatible"
+    },
+    {
+      "id": "g134",
+      "level": "c1",
+      "prompt": "Complete: Were the sample larger, the estimate ___ more precise.",
+      "options": [
+        "would be",
+        "will have been",
+        "is"
+      ],
+      "answer": "would be"
+    },
+    {
+      "id": "g135",
+      "level": "c1",
+      "prompt": "Choose the correct construction: No sooner ___ than criticism emerged.",
+      "options": [
+        "had the measure been announced",
+        "the measure announced",
+        "was announced the measure"
+      ],
+      "answer": "had the measure been announced"
+    },
+    {
+      "id": "g136",
+      "level": "c1",
+      "prompt": "Complete: The argument is persuasive, ___ some limitations remain.",
+      "options": [
+        "albeit",
+        "whereas of",
+        "despite that"
+      ],
+      "answer": "albeit"
     }
   ]
 }

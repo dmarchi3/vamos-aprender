@@ -1,0 +1,318 @@
+{
+  "language": "it",
+  "module": "sentences",
+  "questions": [
+    {
+      "id": "is01",
+      "level": "a1",
+      "prompt": "Vuoi salutare un amico al mattino.",
+      "options": [
+        "Buongiorno!",
+        "Buonanotte ieri.",
+        "Arrivederci domani sera."
+      ],
+      "answer": "Buongiorno!",
+      "pt": "Você quer cumprimentar um amigo pela manhã."
+    },
+    {
+      "id": "is02",
+      "level": "a1",
+      "prompt": "Vuoi dire il tuo nome.",
+      "options": [
+        "Mi chiamo Luca.",
+        "Io nome Luca.",
+        "Sono chiamare Luca."
+      ],
+      "answer": "Mi chiamo Luca.",
+      "pt": "Você quer dizer seu nome."
+    },
+    {
+      "id": "is03",
+      "level": "a1",
+      "prompt": "Vuoi chiedere il prezzo di un libro.",
+      "options": [
+        "Quanto costa questo libro?",
+        "Dove è il libro costa?",
+        "Che prezzo tu libro?"
+      ],
+      "answer": "Quanto costa questo libro?",
+      "pt": "Você quer perguntar o preço de um livro."
+    },
+    {
+      "id": "is04",
+      "level": "a1",
+      "prompt": "Vuoi ordinare dell’acqua al bar.",
+      "options": [
+        "Vorrei un’acqua, per favore.",
+        "Sono acqua, grazie.",
+        "Dare acqua io."
+      ],
+      "answer": "Vorrei un’acqua, per favore.",
+      "pt": "Você quer pedir água no café."
+    },
+    {
+      "id": "is05",
+      "level": "a1",
+      "prompt": "Vuoi ringraziare qualcuno.",
+      "options": [
+        "Grazie mille!",
+        "Scusa domani!",
+        "Prego ieri!"
+      ],
+      "answer": "Grazie mille!",
+      "pt": "Você quer agradecer alguém."
+    },
+    {
+      "id": "is06",
+      "level": "a1",
+      "prompt": "Vuoi chiedere dove si trova la stazione.",
+      "options": [
+        "Dov’è la stazione?",
+        "Quando è la stazione?",
+        "Chi stazione è?"
+      ],
+      "answer": "Dov’è la stazione?",
+      "pt": "Você quer perguntar onde fica a estação."
+    },
+    {
+      "id": "is07",
+      "level": "a2",
+      "prompt": "Vuoi spiegare che ieri non sei potuto venire.",
+      "options": [
+        "Ieri non sono potuto venire.",
+        "Ieri non posso venire domani.",
+        "Ieri non venire potuto."
+      ],
+      "answer": "Ieri non sono potuto venire.",
+      "pt": "Você quer explicar que ontem não pôde vir."
+    },
+    {
+      "id": "is08",
+      "level": "a2",
+      "prompt": "Vuoi invitare un’amica al cinema.",
+      "options": [
+        "Ti va di andare al cinema?",
+        "Tu vuoi cinema ieri?",
+        "Andiamo cinema per me?"
+      ],
+      "answer": "Ti va di andare al cinema?",
+      "pt": "Você quer convidar uma amiga para ir ao cinema."
+    },
+    {
+      "id": "is09",
+      "level": "a2",
+      "prompt": "Vuoi chiedere indicazioni per il centro.",
+      "options": [
+        "Come posso arrivare in centro?",
+        "Quanto centro è arrivare?",
+        "Dove centro posso?"
+      ],
+      "answer": "Come posso arrivare in centro?",
+      "pt": "Você quer pedir orientações para chegar ao centro."
+    },
+    {
+      "id": "is10",
+      "level": "a2",
+      "prompt": "Vuoi dire che hai già mangiato.",
+      "options": [
+        "Ho già mangiato.",
+        "Sono già mangiare.",
+        "Già mangio ieri."
+      ],
+      "answer": "Ho già mangiato.",
+      "pt": "Você quer dizer que já comeu."
+    },
+    {
+      "id": "is11",
+      "level": "a2",
+      "prompt": "Vuoi chiedere a qualcuno di parlare più lentamente.",
+      "options": [
+        "Puoi parlare più lentamente, per favore?",
+        "Parla lento tu ieri.",
+        "Puoi lentamente parlare più?"
+      ],
+      "answer": "Puoi parlare più lentamente, per favore?",
+      "pt": "Você quer pedir a alguém que fale mais devagar."
+    },
+    {
+      "id": "is12",
+      "level": "a2",
+      "prompt": "Vuoi dire che il treno parte alle otto.",
+      "options": [
+        "Il treno parte alle otto.",
+        "Il treno partire otto ieri.",
+        "Alle otto il treno partito."
+      ],
+      "answer": "Il treno parte alle otto.",
+      "pt": "Você quer dizer que o trem parte às oito."
+    },
+    {
+      "id": "is13",
+      "level": "b1",
+      "prompt": "Vuoi spiegare perché sei arrivato tardi.",
+      "options": [
+        "Sono arrivato tardi perché c’era traffico.",
+        "Sono tardi perché traffico essere.",
+        "Arrivavo tardi per c’è traffico."
+      ],
+      "answer": "Sono arrivato tardi perché c’era traffico.",
+      "pt": "Você quer explicar por que chegou atrasado."
+    },
+    {
+      "id": "is14",
+      "level": "b1",
+      "prompt": "Vuoi raccontare un’esperienza che ti è piaciuta molto.",
+      "options": [
+        "È stata un’esperienza davvero indimenticabile.",
+        "È stato esperienza molto ricordare.",
+        "Era un’esperienza ricordato."
+      ],
+      "answer": "È stata un’esperienza davvero indimenticabile.",
+      "pt": "Você quer contar uma experiência de que gostou muito."
+    },
+    {
+      "id": "is15",
+      "level": "b1",
+      "prompt": "Vuoi chiedere un chiarimento durante una conversazione.",
+      "options": [
+        "Potresti spiegarmi meglio questo punto?",
+        "Spiegare tu questo punto meglio?",
+        "Che punto tu spiegato?"
+      ],
+      "answer": "Potresti spiegarmi meglio questo punto?",
+      "pt": "Você quer pedir um esclarecimento durante uma conversa."
+    },
+    {
+      "id": "is16",
+      "level": "b1",
+      "prompt": "Vuoi dire che preferisci viaggiare in treno.",
+      "options": [
+        "Preferisco viaggiare in treno.",
+        "Preferisco che viaggio treno.",
+        "Io preferire treno viaggiare."
+      ],
+      "answer": "Preferisco viaggiare in treno.",
+      "pt": "Você quer dizer que prefere viajar de trem."
+    },
+    {
+      "id": "is17",
+      "level": "b1",
+      "prompt": "Vuoi proporre di rimandare la riunione.",
+      "options": [
+        "Potremmo rimandare la riunione?",
+        "Noi rimandare riunione ieri.",
+        "Riunione può rimandato?"
+      ],
+      "answer": "Potremmo rimandare la riunione?",
+      "pt": "Você quer propor adiar a reunião."
+    },
+    {
+      "id": "is18",
+      "level": "b1",
+      "prompt": "Vuoi dire che studi italiano da due anni.",
+      "options": [
+        "Studio italiano da due anni.",
+        "Studio italiano per due anni fa.",
+        "Sono studio italiano due anni."
+      ],
+      "answer": "Studio italiano da due anni.",
+      "pt": "Você quer dizer que estuda italiano há dois anos."
+    },
+    {
+      "id": "is19",
+      "level": "b2",
+      "prompt": "Vuoi dissentire educatamente durante una riunione.",
+      "options": [
+        "Capisco il tuo punto di vista, ma la penso diversamente.",
+        "Hai torto e non capisci.",
+        "Questa opinione è impossibile."
+      ],
+      "answer": "Capisco il tuo punto di vista, ma la penso diversamente.",
+      "pt": "Você quer discordar educadamente durante uma reunião."
+    },
+    {
+      "id": "is20",
+      "level": "b2",
+      "prompt": "Devi spiegare che un treno è stato ritardato dal maltempo.",
+      "options": [
+        "Il treno ha subito un ritardo a causa del maltempo.",
+        "Il treno ha ritardato dal tempo.",
+        "Il treno è ritardo per pioggia."
+      ],
+      "answer": "Il treno ha subito un ritardo a causa del maltempo.",
+      "pt": "Você precisa explicar que um trem atrasou por causa do mau tempo."
+    },
+    {
+      "id": "is21",
+      "level": "b2",
+      "prompt": "Vuoi chiedere a qualcuno di approfondire un argomento.",
+      "options": [
+        "Potresti approfondire quello che intendi?",
+        "Puoi dire di più cosa intendi?",
+        "Che cosa tu intendi approfondito?"
+      ],
+      "answer": "Potresti approfondire quello che intendi?",
+      "pt": "Você quer pedir que alguém aprofunde um assunto."
+    },
+    {
+      "id": "is22",
+      "level": "b2",
+      "prompt": "Vuoi descrivere un piano che potrebbe cambiare in base ai risultati.",
+      "options": [
+        "Il piano potrebbe subire modifiche in base ai risultati.",
+        "Il piano cambia soggetto risultati.",
+        "Il piano è dipendente cambiare."
+      ],
+      "answer": "Il piano potrebbe subire modifiche in base ai risultati.",
+      "pt": "Você quer descrever um plano que pode mudar conforme os resultados."
+    },
+    {
+      "id": "is23",
+      "level": "c1",
+      "prompt": "Vuoi riconoscere una preoccupazione sottolineando un limite.",
+      "options": [
+        "Pur comprendendo la preoccupazione, dobbiamo considerare le prove disponibili.",
+        "La preoccupazione è, ma prove non.",
+        "Nonostante capisco, le prove no."
+      ],
+      "answer": "Pur comprendendo la preoccupazione, dobbiamo considerare le prove disponibili.",
+      "pt": "Você quer reconhecer uma preocupação e destacar uma limitação."
+    },
+    {
+      "id": "is24",
+      "level": "c1",
+      "prompt": "Vuoi dire che un risultato era inatteso, ma comprensibile a posteriori.",
+      "options": [
+        "L’esito era imprevedibile, sebbene appaia sensato col senno di poi.",
+        "L’esito non visto, ma ora senso.",
+        "Il risultato era inaspettato, sebbene retrospettiva."
+      ],
+      "answer": "L’esito era imprevedibile, sebbene appaia sensato col senno di poi.",
+      "pt": "Você quer dizer que um resultado foi inesperado, mas compreensível retrospectivamente."
+    },
+    {
+      "id": "is25",
+      "level": "c1",
+      "prompt": "Vuoi esprimere alcune riserve su una proposta.",
+      "options": [
+        "Nutro alcune riserve sulla proposta nella sua forma attuale.",
+        "Riserbo la proposta in alcuni modi.",
+        "Sto riservando alla proposta."
+      ],
+      "answer": "Nutro alcune riserve sulla proposta nella sua forma attuale.",
+      "pt": "Você quer expressar algumas ressalvas sobre uma proposta."
+    },
+    {
+      "id": "is26",
+      "level": "c1",
+      "prompt": "Vuoi descrivere una decisione che bilancia priorità contrastanti.",
+      "options": [
+        "La decisione riflette un compromesso tra priorità concorrenti.",
+        "La decisione fa un commercio di priorità.",
+        "La decisione è bilanciata sulle priorità."
+      ],
+      "answer": "La decisione riflette un compromesso tra priorità concorrenti.",
+      "pt": "Você quer descrever uma decisão que equilibra prioridades conflitantes."
+    }
+  ]
+}

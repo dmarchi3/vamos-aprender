@@ -313,6 +313,198 @@
       ],
       "answer": "La decisione riflette un compromesso tra priorità concorrenti.",
       "pt": "Você quer descrever uma decisão que equilibra prioridades conflitantes."
+    },
+    {
+      "id": "is27",
+      "level": "b2",
+      "prompt": "Devi presentare prove secondo cui una politica ha prodotto risultati contrastanti.",
+      "options": [
+        "Le prove suggeriscono che la politica abbia avuto risultati contrastanti.",
+        "La politica è stata perfetta sotto ogni aspetto.",
+        "Non serve esaminare i risultati."
+      ],
+      "answer": "Le prove suggeriscono che la politica abbia avuto risultati contrastanti.",
+      "pt": "Você precisa apresentar evidências de que uma política produziu resultados mistos."
+    },
+    {
+      "id": "is28",
+      "level": "b2",
+      "prompt": "Vuoi spiegare perché un Paese investe nelle energie rinnovabili.",
+      "options": [
+        "La transizione può rafforzare la sicurezza energetica e ridurre le emissioni.",
+        "Le energie rinnovabili sono solo una moda.",
+        "Il Paese investe perché l’energia è verde."
+      ],
+      "answer": "La transizione può rafforzare la sicurezza energetica e ridurre le emissioni.",
+      "pt": "Você quer explicar por que um país investe em energias renováveis."
+    },
+    {
+      "id": "is29",
+      "level": "b2",
+      "prompt": "Devi formulare una conclusione prudente in una discussione accademica.",
+      "options": [
+        "Questi risultati vanno interpretati con una certa cautela.",
+        "Questi risultati dimostrano tutto senza alcun dubbio.",
+        "Nessun’altra prova potrebbe essere rilevante."
+      ],
+      "answer": "Questi risultati vanno interpretati con una certa cautela.",
+      "pt": "Você precisa formular uma conclusão cautelosa em uma discussão acadêmica."
+    },
+    {
+      "id": "is30",
+      "level": "b2",
+      "prompt": "Vuoi confrontare due spiegazioni economiche.",
+      "options": [
+        "La prima interpretazione sottolinea gli incentivi, mentre la seconda si concentra sulle istituzioni.",
+        "Le due interpretazioni sono identiche sotto ogni aspetto.",
+        "La seconda spiegazione è più migliore."
+      ],
+      "answer": "La prima interpretazione sottolinea gli incentivi, mentre la seconda si concentra sulle istituzioni.",
+      "pt": "Você quer comparar duas explicações econômicas."
+    },
+    {
+      "id": "is31",
+      "level": "b2",
+      "prompt": "Stai discutendo gli effetti dell’automazione sull’occupazione.",
+      "options": [
+        "L’automazione probabilmente trasformerà le mansioni, anche se i suoi effetti complessivi sull’occupazione restano dibattuti.",
+        "L’automazione eliminerà sicuramente ogni professione.",
+        "L’occupazione non ha alcun rapporto con la tecnologia."
+      ],
+      "answer": "L’automazione probabilmente trasformerà le mansioni, anche se i suoi effetti complessivi sull’occupazione restano dibattuti.",
+      "pt": "Você está discutindo os efeitos da automação sobre o emprego."
+    },
+    {
+      "id": "is32",
+      "level": "b2",
+      "prompt": "Vuoi riconoscere un’obiezione in un saggio formale.",
+      "options": [
+        "È vero che questo approccio presenta dei limiti; tuttavia, offre vantaggi importanti.",
+        "L’altra posizione è stupida e irrilevante.",
+        "Non devo considerare le obiezioni."
+      ],
+      "answer": "È vero che questo approccio presenta dei limiti; tuttavia, offre vantaggi importanti.",
+      "pt": "Você quer reconhecer uma objeção em um ensaio formal."
+    },
+    {
+      "id": "is33",
+      "level": "b2",
+      "prompt": "Devi spiegare lo scopo di un campione di ricerca.",
+      "options": [
+        "Il campione è stato selezionato per rappresentare diverse fasce d’età e livelli di reddito.",
+        "Il campione è stato scelto perché sembrava interessante.",
+        "Il campione rappresenta automaticamente tutte le persone."
+      ],
+      "answer": "Il campione è stato selezionato per rappresentare diverse fasce d’età e livelli di reddito.",
+      "pt": "Você precisa explicar a finalidade de uma amostra de pesquisa."
+    },
+    {
+      "id": "is34",
+      "level": "b2",
+      "prompt": "Vuoi descrivere una sfida ambientale a lungo termine.",
+      "options": [
+        "Affrontare la perdita di biodiversità richiede un’azione coordinata tra diversi settori.",
+        "La biodiversità si riprenderà senza alcun intervento.",
+        "Il problema è troppo vecchio per meritare attenzione."
+      ],
+      "answer": "Affrontare la perdita di biodiversità richiede un’azione coordinata tra diversi settori.",
+      "pt": "Você quer descrever um desafio ambiental de longo prazo."
+    },
+    {
+      "id": "is35",
+      "level": "c1",
+      "prompt": "Stai valutando criticamente una teoria economica ampiamente accettata.",
+      "options": [
+        "La sua capacità esplicativa è notevole, sebbene alcune ipotesi meritino un esame più approfondito.",
+        "La teoria è indiscutibilmente corretta in ogni contesto.",
+        "La teoria è vecchia, quindi deve essere falsa."
+      ],
+      "answer": "La sua capacità esplicativa è notevole, sebbene alcune ipotesi meritino un esame più approfondito.",
+      "pt": "Você está avaliando criticamente uma teoria econômica amplamente aceita."
+    },
+    {
+      "id": "is36",
+      "level": "c1",
+      "prompt": "Vuoi distinguere i risultati empirici dalle affermazioni normative.",
+      "options": [
+        "I dati descrivono i risultati osservati; da soli, non determinano ciò che si dovrebbe fare.",
+        "I dati stabiliscono automaticamente la posizione morale corretta.",
+        "Fatti e valori sono sempre identici."
+      ],
+      "answer": "I dati descrivono i risultati osservati; da soli, non determinano ciò che si dovrebbe fare.",
+      "pt": "Você quer distinguir resultados empíricos de afirmações normativas."
+    },
+    {
+      "id": "is37",
+      "level": "c1",
+      "prompt": "Stai discutendo le conseguenze involontarie della regolamentazione.",
+      "options": [
+        "Una valutazione completa dovrebbe considerare gli effetti indiretti e il possibile fenomeno della cattura regolatoria.",
+        "Per valutare una norma contano soltanto gli obiettivi dichiarati.",
+        "È impossibile prevedere gli effetti involontari."
+      ],
+      "answer": "Una valutazione completa dovrebbe considerare gli effetti indiretti e il possibile fenomeno della cattura regolatoria.",
+      "pt": "Você está discutindo consequências não intencionais da regulação."
+    },
+    {
+      "id": "is38",
+      "level": "c1",
+      "prompt": "Devi introdurre un limite in un articolo scientifico.",
+      "options": [
+        "Nonostante questi contributi, lo studio è limitato dalla disponibilità di dati longitudinali.",
+        "Questo studio non presenta alcun limite.",
+        "I dati sono limitati, quindi l’intero argomento è privo di significato."
+      ],
+      "answer": "Nonostante questi contributi, lo studio è limitato dalla disponibilità di dati longitudinali.",
+      "pt": "Você precisa introduzir uma limitação em um artigo científico."
+    },
+    {
+      "id": "is39",
+      "level": "c1",
+      "prompt": "Confronti interpretazioni concorrenti di un evento storico.",
+      "options": [
+        "Le interpretazioni differiscono soprattutto per il peso attribuito alle forze strutturali e all’iniziativa individuale.",
+        "Le interpretazioni differiscono perché un libro è più lungo.",
+        "Esiste un solo modo possibile di comprendere la storia."
+      ],
+      "answer": "Le interpretazioni differiscono soprattutto per il peso attribuito alle forze strutturali e all’iniziativa individuale.",
+      "pt": "Você compara interpretações concorrentes de um acontecimento histórico."
+    },
+    {
+      "id": "is40",
+      "level": "c1",
+      "prompt": "Vuoi formulare con cautela un’affermazione causale.",
+      "options": [
+        "I risultati sono compatibili con un meccanismo causale, ma non lo dimostrano in modo definitivo.",
+        "I risultati provano la causa senza alcuna incertezza.",
+        "La causa è ovvia perché gli eventi si sono verificati insieme."
+      ],
+      "answer": "I risultati sono compatibili con un meccanismo causale, ma non lo dimostrano in modo definitivo.",
+      "pt": "Você quer formular com cautela uma afirmação causal."
+    },
+    {
+      "id": "is41",
+      "level": "c1",
+      "prompt": "Stai discutendo il cambiamento istituzionale.",
+      "options": [
+        "La riforma istituzionale tende a dipendere dal percorso storico, riflettendo scelte precedenti e incentivi consolidati.",
+        "Le istituzioni cambiano indipendentemente dalla storia e dagli incentivi.",
+        "Ogni riforma istituzionale produce risultati identici."
+      ],
+      "answer": "La riforma istituzionale tende a dipendere dal percorso storico, riflettendo scelte precedenti e incentivi consolidati.",
+      "pt": "Você está discutindo a mudança institucional."
+    },
+    {
+      "id": "is42",
+      "level": "c1",
+      "prompt": "Vuoi concludere un’argomentazione riconoscendo l’incertezza.",
+      "options": [
+        "Nel complesso, le prove sostengono questa interpretazione, seppure in via provvisoria.",
+        "Questo chiude definitivamente il dibattito.",
+        "Non è necessario considerare spiegazioni alternative."
+      ],
+      "answer": "Nel complesso, le prove sostengono questa interpretazione, seppure in via provvisoria.",
+      "pt": "Você quer concluir um argumento reconhecendo a incerteza."
     }
   ]
 }

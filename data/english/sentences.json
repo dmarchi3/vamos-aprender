@@ -1,0 +1,292 @@
+{
+  "language": "en",
+  "module": "sentences",
+  "questions": [
+    {
+      "id": "s01",
+      "level": "a1",
+      "prompt": "You meet a friend in the morning. What do you say?",
+      "options": [
+        "Good morning!",
+        "Good night!",
+        "Goodbye!"
+      ],
+      "answer": "Good morning!"
+    },
+    {
+      "id": "s02",
+      "level": "a1",
+      "prompt": "Someone asks: “How are you?”",
+      "options": [
+        "I'm fine, thank you!",
+        "My name is Leo.",
+        "I'm eight years old."
+      ],
+      "answer": "I'm fine, thank you!"
+    },
+    {
+      "id": "s03",
+      "level": "a1",
+      "prompt": "You want to know someone's name.",
+      "options": [
+        "How old are you?",
+        "What's your name?",
+        "Where are you?"
+      ],
+      "answer": "What's your name?"
+    },
+    {
+      "id": "s04",
+      "level": "a1",
+      "prompt": "You want some water. What do you say?",
+      "options": [
+        "Water, please.",
+        "Goodbye, water.",
+        "I'm water."
+      ],
+      "answer": "Water, please."
+    },
+    {
+      "id": "s05",
+      "level": "a1",
+      "prompt": "You are leaving your friend. What do you say?",
+      "options": [
+        "Hello!",
+        "Goodbye!",
+        "Good morning!"
+      ],
+      "answer": "Goodbye!"
+    },
+    {
+      "id": "s06",
+      "level": "a1",
+      "prompt": "A friend says “Thank you!” You reply:",
+      "options": [
+        "You're welcome!",
+        "I'm seven.",
+        "See you yesterday."
+      ],
+      "answer": "You're welcome!"
+    },
+    {
+      "id": "s07",
+      "level": "a2",
+      "prompt": "You want to ask where the library is.",
+      "options": [
+        "Where is the library?",
+        "What is your library?",
+        "Who library is?"
+      ],
+      "answer": "Where is the library?"
+    },
+    {
+      "id": "s08",
+      "level": "a2",
+      "prompt": "A friend asks: “Would you like some juice?”",
+      "options": [
+        "Yes, please!",
+        "I am a juice.",
+        "My juice is blue."
+      ],
+      "answer": "Yes, please!"
+    },
+    {
+      "id": "s09",
+      "level": "a2",
+      "prompt": "You did not hear someone. What can you say?",
+      "options": [
+        "Can you repeat, please?",
+        "I am repeating you.",
+        "What color is it?"
+      ],
+      "answer": "Can you repeat, please?"
+    },
+    {
+      "id": "s10",
+      "level": "a2",
+      "prompt": "You want to introduce your sister.",
+      "options": [
+        "This is my sister.",
+        "She are my sister.",
+        "I have sister this."
+      ],
+      "answer": "This is my sister."
+    },
+    {
+      "id": "s11",
+      "level": "a2",
+      "prompt": "A: “What time is it?”  B:",
+      "options": [
+        "It's three o'clock.",
+        "It's a blue clock.",
+        "I'm three clocks."
+      ],
+      "answer": "It's three o'clock."
+    },
+    {
+      "id": "s12",
+      "level": "a2",
+      "prompt": "You want to ask for help politely.",
+      "options": [
+        "Can you help me, please?",
+        "You help me yesterday?",
+        "I helping you?"
+      ],
+      "answer": "Can you help me, please?"
+    },
+    {
+      "id": "s13",
+      "level": "b1",
+      "prompt": "A: “What did you do yesterday?”  B:",
+      "options": [
+        "I visit my grandma.",
+        "I visited my grandma.",
+        "I visiting my grandma."
+      ],
+      "answer": "I visited my grandma."
+    },
+    {
+      "id": "s14",
+      "level": "b1",
+      "prompt": "You want to ask about someone's favorite food.",
+      "options": [
+        "What food do you like best?",
+        "Where food you are?",
+        "What is you food?"
+      ],
+      "answer": "What food do you like best?"
+    },
+    {
+      "id": "s15",
+      "level": "b1",
+      "prompt": "A: “I'm sorry I'm late.”  B:",
+      "options": [
+        "That's okay. Come in.",
+        "I'm late too yesterday.",
+        "You are welcome late."
+      ],
+      "answer": "That's okay. Come in."
+    },
+    {
+      "id": "s16",
+      "level": "b1",
+      "prompt": "You want to say that you have never visited London.",
+      "options": [
+        "I never been to London.",
+        "I've never been to London.",
+        "I have never be London."
+      ],
+      "answer": "I've never been to London."
+    },
+    {
+      "id": "s17",
+      "level": "b1",
+      "prompt": "A: “Could I borrow your pencil?”  B:",
+      "options": [
+        "Of course. Here you are.",
+        "I am pencil yesterday.",
+        "No, I could pencil."
+      ],
+      "answer": "Of course. Here you are."
+    },
+    {
+      "id": "s18",
+      "level": "b1",
+      "prompt": "You want to ask how someone travels to school.",
+      "options": [
+        "How do you get to school?",
+        "How are you school?",
+        "How you school get?"
+      ],
+      "answer": "How do you get to school?"
+    },
+    {
+      "id": "s19",
+      "level": "b2",
+      "prompt": "You want to politely disagree with an opinion in a meeting.",
+      "options": [
+        "I see your point, but I have a slightly different view.",
+        "You are wrong and I don't agree.",
+        "That opinion is not possible."
+      ],
+      "answer": "I see your point, but I have a slightly different view."
+    },
+    {
+      "id": "s20",
+      "level": "b2",
+      "prompt": "You need to explain that a train was delayed because of bad weather.",
+      "options": [
+        "The train put off because weather.",
+        "The train was delayed due to bad weather.",
+        "The train delayed by the weathering."
+      ],
+      "answer": "The train was delayed due to bad weather."
+    },
+    {
+      "id": "s21",
+      "level": "b2",
+      "prompt": "You want to ask someone to clarify a point professionally.",
+      "options": [
+        "Could you elaborate on what you mean?",
+        "Say again your thing.",
+        "What you mean exactly?"
+      ],
+      "answer": "Could you elaborate on what you mean?"
+    },
+    {
+      "id": "s22",
+      "level": "b2",
+      "prompt": "You want to describe a plan that may change depending on the results.",
+      "options": [
+        "The plan is subject to change depending on the results.",
+        "The plan changes subject the results.",
+        "The plan is depending change results."
+      ],
+      "answer": "The plan is subject to change depending on the results."
+    },
+    {
+      "id": "s23",
+      "level": "c1",
+      "prompt": "You want to acknowledge a concern while emphasizing a limitation.",
+      "options": [
+        "While I appreciate the concern, we have to consider the available evidence.",
+        "I appreciate concern but evidence is not.",
+        "Despite I understand, evidence isn't."
+      ],
+      "answer": "While I appreciate the concern, we have to consider the available evidence."
+    },
+    {
+      "id": "s24",
+      "level": "c1",
+      "prompt": "You want to say that a result was unexpected but understandable in retrospect.",
+      "options": [
+        "The outcome was unforeseen, though it makes sense in hindsight.",
+        "The outcome was not seeing, but now sense.",
+        "The result was unexpectedly, although retrospect."
+      ],
+      "answer": "The outcome was unforeseen, though it makes sense in hindsight."
+    },
+    {
+      "id": "s25",
+      "level": "c1",
+      "prompt": "You want to express a careful reservation about a proposal.",
+      "options": [
+        "I have some reservations about the proposal as it stands.",
+        "I reserve the proposal in some ways.",
+        "I am reserving to the proposal."
+      ],
+      "answer": "I have some reservations about the proposal as it stands."
+    },
+    {
+      "id": "s26",
+      "level": "c1",
+      "prompt": "You want to describe a decision that balances several competing priorities.",
+      "options": [
+        "The decision reflects a trade-off between competing priorities.",
+        "The decision makes a trade with priorities competing.",
+        "The decision is balanced on priority competitions."
+      ],
+      "answer": "The decision reflects a trade-off between competing priorities."
+    }
+  ]
+}

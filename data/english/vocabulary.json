@@ -229,6 +229,102 @@
       "level": "c1",
       "word": "consequence",
       "emoji": "🔗"
+    },
+    {
+      "level": "b2",
+      "word": "economic growth",
+      "emoji": "📈",
+      "id": "v39"
+    },
+    {
+      "level": "b2",
+      "word": "public expenditure",
+      "emoji": "🏛️",
+      "id": "v40"
+    },
+    {
+      "level": "b2",
+      "word": "renewable energy",
+      "emoji": "🌱",
+      "id": "v41"
+    },
+    {
+      "level": "b2",
+      "word": "data protection",
+      "emoji": "🔐",
+      "id": "v42"
+    },
+    {
+      "level": "b2",
+      "word": "labour market",
+      "emoji": "💼",
+      "id": "v43"
+    },
+    {
+      "level": "b2",
+      "word": "income inequality",
+      "emoji": "⚖️",
+      "id": "v44"
+    },
+    {
+      "level": "b2",
+      "word": "scientific evidence",
+      "emoji": "🔬",
+      "id": "v45"
+    },
+    {
+      "level": "b2",
+      "word": "supply chain",
+      "emoji": "🚚",
+      "id": "v46"
+    },
+    {
+      "level": "c1",
+      "word": "opportunity cost",
+      "emoji": "💱",
+      "id": "v47"
+    },
+    {
+      "level": "c1",
+      "word": "institutional framework",
+      "emoji": "🏛️",
+      "id": "v48"
+    },
+    {
+      "level": "c1",
+      "word": "methodological approach",
+      "emoji": "📚",
+      "id": "v49"
+    },
+    {
+      "level": "c1",
+      "word": "regulatory oversight",
+      "emoji": "🧭",
+      "id": "v50"
+    },
+    {
+      "level": "c1",
+      "word": "geopolitical landscape",
+      "emoji": "🌐",
+      "id": "v51"
+    },
+    {
+      "level": "c1",
+      "word": "cognitive bias",
+      "emoji": "🧠",
+      "id": "v52"
+    },
+    {
+      "level": "c1",
+      "word": "empirical findings",
+      "emoji": "📊",
+      "id": "v53"
+    },
+    {
+      "level": "c1",
+      "word": "sustainable development",
+      "emoji": "🌍",
+      "id": "v54"
     }
   ]
 }

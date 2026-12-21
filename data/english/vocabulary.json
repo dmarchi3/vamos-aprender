@@ -505,6 +505,216 @@
       "word": "paradigm shift",
       "emoji": "🔄",
       "id": "v113"
+    },
+    {
+      "id": "v114",
+      "level": "a1",
+      "word": "plate",
+      "emoji": "🍽️"
+    },
+    {
+      "id": "v115",
+      "level": "a1",
+      "word": "spoon",
+      "emoji": "🥄"
+    },
+    {
+      "id": "v116",
+      "level": "a1",
+      "word": "sock",
+      "emoji": "🧦"
+    },
+    {
+      "id": "v117",
+      "level": "a1",
+      "word": "door",
+      "emoji": "🚪"
+    },
+    {
+      "id": "v118",
+      "level": "a1",
+      "word": "juice",
+      "emoji": "🧃"
+    },
+    {
+      "id": "v119",
+      "level": "a1",
+      "word": "grandmother",
+      "emoji": "👵"
+    },
+    {
+      "id": "v120",
+      "level": "a1",
+      "word": "rain",
+      "emoji": "🌧️"
+    },
+    {
+      "id": "v121",
+      "level": "a2",
+      "word": "ticket",
+      "emoji": "🎟️"
+    },
+    {
+      "id": "v122",
+      "level": "a2",
+      "word": "bakery",
+      "emoji": "🥖"
+    },
+    {
+      "id": "v123",
+      "level": "a2",
+      "word": "borrow",
+      "emoji": "🤲"
+    },
+    {
+      "id": "v124",
+      "level": "a2",
+      "word": "nearly",
+      "emoji": "⏳"
+    },
+    {
+      "id": "v125",
+      "level": "a2",
+      "word": "appointment",
+      "emoji": "📅"
+    },
+    {
+      "id": "v126",
+      "level": "a2",
+      "word": "comfortable",
+      "emoji": "🛋️"
+    },
+    {
+      "id": "v127",
+      "level": "a2",
+      "word": "neighbour",
+      "emoji": "🏘️"
+    },
+    {
+      "id": "v128",
+      "level": "b1",
+      "word": "deadline",
+      "emoji": "⏰"
+    },
+    {
+      "id": "v129",
+      "level": "b1",
+      "word": "confidence",
+      "emoji": "💪"
+    },
+    {
+      "id": "v130",
+      "level": "b1",
+      "word": "improvement",
+      "emoji": "📈"
+    },
+    {
+      "id": "v131",
+      "level": "b1",
+      "word": "commute",
+      "emoji": "🚌"
+    },
+    {
+      "id": "v132",
+      "level": "b1",
+      "word": "survey",
+      "emoji": "📋"
+    },
+    {
+      "id": "v133",
+      "level": "b1",
+      "word": "waste",
+      "emoji": "♻️"
+    },
+    {
+      "id": "v134",
+      "level": "b1",
+      "word": "requirement",
+      "emoji": "📝"
+    },
+    {
+      "id": "v135",
+      "level": "b2",
+      "word": "trade-off",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "v136",
+      "level": "b2",
+      "word": "productivity",
+      "emoji": "🏭"
+    },
+    {
+      "id": "v137",
+      "level": "b2",
+      "word": "stakeholder",
+      "emoji": "👥"
+    },
+    {
+      "id": "v138",
+      "level": "b2",
+      "word": "infrastructure",
+      "emoji": "🌉"
+    },
+    {
+      "id": "v139",
+      "level": "b2",
+      "word": "transparency",
+      "emoji": "🔎"
+    },
+    {
+      "id": "v140",
+      "level": "b2",
+      "word": "monetary policy",
+      "emoji": "🏦"
+    },
+    {
+      "id": "v141",
+      "level": "b2",
+      "word": "biodiversity",
+      "emoji": "🦋"
+    },
+    {
+      "id": "v142",
+      "level": "c1",
+      "word": "accountability",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "v143",
+      "level": "c1",
+      "word": "institutional capacity",
+      "emoji": "🏛️"
+    },
+    {
+      "id": "v144",
+      "level": "c1",
+      "word": "regulatory capture",
+      "emoji": "🧲"
+    },
+    {
+      "id": "v145",
+      "level": "c1",
+      "word": "counterfactual",
+      "emoji": "🔬"
+    },
+    {
+      "id": "v146",
+      "level": "c1",
+      "word": "path dependence",
+      "emoji": "🛤️"
+    },
+    {
+      "id": "v147",
+      "level": "c1",
+      "word": "distributive effects",
+      "emoji": "📊"
+    },
+    {
+      "id": "v148",
+      "level": "c1",
+      "word": "epistemic uncertainty",
+      "emoji": "❓"
     }
   ]
 }

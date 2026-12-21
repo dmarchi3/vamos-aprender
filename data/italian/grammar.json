@@ -1,0 +1,318 @@
+{
+  "language": "it",
+  "module": "grammar",
+  "questions": [
+    {
+      "id": "ig01",
+      "level": "a1",
+      "prompt": "Come si dice “I am happy” in italiano?",
+      "options": [
+        "Io sono felice.",
+        "Io sei felice.",
+        "Io è felice."
+      ],
+      "answer": "Io sono felice.",
+      "pt": "Como se diz “I am happy” em italiano?"
+    },
+    {
+      "id": "ig02",
+      "level": "a1",
+      "prompt": "Qual è l’articolo corretto: ___ libro?",
+      "options": [
+        "la",
+        "il",
+        "lo"
+      ],
+      "answer": "il",
+      "pt": "Qual é o artigo correto: ___ livro?"
+    },
+    {
+      "id": "ig03",
+      "level": "a1",
+      "prompt": "Completa: Tu ___ una mela.",
+      "options": [
+        "ha",
+        "hai",
+        "hanno"
+      ],
+      "answer": "hai",
+      "pt": "Complete: Tu ___ uma maçã."
+    },
+    {
+      "id": "ig04",
+      "level": "a1",
+      "prompt": "Quale parola è un colore?",
+      "options": [
+        "correre",
+        "rosso",
+        "mangiare"
+      ],
+      "answer": "rosso",
+      "pt": "Qual palavra é uma cor?"
+    },
+    {
+      "id": "ig05",
+      "level": "a1",
+      "prompt": "Completa: Noi ___ a Roma.",
+      "options": [
+        "abito",
+        "abita",
+        "abitiamo"
+      ],
+      "answer": "abitiamo",
+      "pt": "Complete: Nós ___ em Roma."
+    },
+    {
+      "id": "ig06",
+      "level": "a1",
+      "prompt": "Qual è il plurale di “casa”?",
+      "options": [
+        "case",
+        "casi",
+        "casa"
+      ],
+      "answer": "case",
+      "pt": "Qual é o plural de “casa”?"
+    },
+    {
+      "id": "ig07",
+      "level": "a2",
+      "prompt": "Completa: Ieri ___ al cinema.",
+      "options": [
+        "vado",
+        "sono andato",
+        "andrò"
+      ],
+      "answer": "sono andato",
+      "pt": "Complete: Ontem ___ ao cinema."
+    },
+    {
+      "id": "ig08",
+      "level": "a2",
+      "prompt": "Scegli la preposizione: Vado ___ scuola.",
+      "options": [
+        "a",
+        "da",
+        "con"
+      ],
+      "answer": "a",
+      "pt": "Escolha a preposição: Vou ___ escola."
+    },
+    {
+      "id": "ig09",
+      "level": "a2",
+      "prompt": "Completa: Maria ___ già finito i compiti.",
+      "options": [
+        "ha",
+        "è",
+        "sono"
+      ],
+      "answer": "ha",
+      "pt": "Complete: Maria já ___ terminado a lição."
+    },
+    {
+      "id": "ig10",
+      "level": "a2",
+      "prompt": "Quale frase è corretta?",
+      "options": [
+        "Mi piace la musica.",
+        "Mi piacciono la musica.",
+        "Io piace musica."
+      ],
+      "answer": "Mi piace la musica.",
+      "pt": "Qual frase está correta?"
+    },
+    {
+      "id": "ig11",
+      "level": "a2",
+      "prompt": "Completa: Quando ero piccolo, ___ spesso al parco.",
+      "options": [
+        "giocavo",
+        "giocherò",
+        "ho giocato"
+      ],
+      "answer": "giocavo",
+      "pt": "Complete: Quando era pequeno, ___ frequentemente no parque."
+    },
+    {
+      "id": "ig12",
+      "level": "a2",
+      "prompt": "Scegli il pronome: Ho visto Anna e ___ ho salutata.",
+      "options": [
+        "lo",
+        "la",
+        "gli"
+      ],
+      "answer": "la",
+      "pt": "Escolha o pronome: Vi Anna e ___ cumprimentei."
+    },
+    {
+      "id": "ig13",
+      "level": "b1",
+      "prompt": "Se domani piove, ___ a casa.",
+      "options": [
+        "rimango",
+        "sono rimasto",
+        "rimanevo"
+      ],
+      "answer": "rimango",
+      "pt": "Se chover amanhã, ___ em casa."
+    },
+    {
+      "id": "ig14",
+      "level": "b1",
+      "prompt": "Completa: Non vengo perché ___ lavorare.",
+      "options": [
+        "devo",
+        "dovuto",
+        "devo di"
+      ],
+      "answer": "devo",
+      "pt": "Complete: Não vou porque ___ trabalhar."
+    },
+    {
+      "id": "ig15",
+      "level": "b1",
+      "prompt": "Quale frase usa correttamente il passato prossimo?",
+      "options": [
+        "Abbiamo visitato Firenze.",
+        "Abbiamo visitare Firenze.",
+        "Siamo visitato Firenze."
+      ],
+      "answer": "Abbiamo visitato Firenze.",
+      "pt": "Qual frase usa corretamente o passato prossimo?"
+    },
+    {
+      "id": "ig16",
+      "level": "b1",
+      "prompt": "Completa: Penso che lui ___ ragione.",
+      "options": [
+        "ha",
+        "abbia",
+        "avere"
+      ],
+      "answer": "abbia",
+      "pt": "Complete: Acho que ele ___ razão."
+    },
+    {
+      "id": "ig17",
+      "level": "b1",
+      "prompt": "Scegli la forma corretta: È la città ___ sono nato.",
+      "options": [
+        "che",
+        "dove",
+        "chi"
+      ],
+      "answer": "dove",
+      "pt": "Escolha a forma correta: É a cidade ___ nasci."
+    },
+    {
+      "id": "ig18",
+      "level": "b1",
+      "prompt": "Completa: Studio italiano ___ due anni.",
+      "options": [
+        "da",
+        "per",
+        "fa"
+      ],
+      "answer": "da",
+      "pt": "Complete: Estudo italiano ___ dois anos."
+    },
+    {
+      "id": "ig19",
+      "level": "b2",
+      "prompt": "Se avessi più tempo, ___ un’altra lingua.",
+      "options": [
+        "imparo",
+        "imparerei",
+        "avrei imparato"
+      ],
+      "answer": "imparerei",
+      "pt": "Se tivesse mais tempo, aprenderia outro idioma."
+    },
+    {
+      "id": "ig20",
+      "level": "b2",
+      "prompt": "Scegli la forma passiva corretta.",
+      "options": [
+        "Il ponte è stato costruito nel 1998.",
+        "Il ponte ha costruito nel 1998.",
+        "Il ponte stato costruito nel 1998."
+      ],
+      "answer": "Il ponte è stato costruito nel 1998.",
+      "pt": "Escolha a forma passiva correta."
+    },
+    {
+      "id": "ig21",
+      "level": "b2",
+      "prompt": "Quando siamo arrivati, il film ___.",
+      "options": [
+        "era già iniziato",
+        "ha già iniziare",
+        "già iniziava stato"
+      ],
+      "answer": "era già iniziato",
+      "pt": "Quando chegamos, o filme já havia começado."
+    },
+    {
+      "id": "ig22",
+      "level": "b2",
+      "prompt": "La persona ___ ti ha chiamato è mia collega.",
+      "options": [
+        "che",
+        "cui",
+        "dove"
+      ],
+      "answer": "che",
+      "pt": "A pessoa ___ ligou é minha colega."
+    },
+    {
+      "id": "ig23",
+      "level": "c1",
+      "prompt": "Scegli la frase con la costruzione più naturale.",
+      "options": [
+        "Raramente ho visto un panorama simile.",
+        "Raramente ho mai visto un panorama simile.",
+        "Raramente visto ho un panorama."
+      ],
+      "answer": "Raramente ho visto un panorama simile.",
+      "pt": "Escolha a frase com a construção mais natural."
+    },
+    {
+      "id": "ig24",
+      "level": "c1",
+      "prompt": "Se ce lo avessero detto prima, ___ diversamente.",
+      "options": [
+        "agiamo",
+        "avremmo agito",
+        "agiremo"
+      ],
+      "answer": "avremmo agito",
+      "pt": "Se tivessem nos contado antes, teríamos agido de outra forma."
+    },
+    {
+      "id": "ig25",
+      "level": "c1",
+      "prompt": "La proposta è stata respinta, ___ i suoi possibili vantaggi.",
+      "options": [
+        "nonostante",
+        "sebbene di",
+        "malgrado di"
+      ],
+      "answer": "nonostante",
+      "pt": "A proposta foi rejeitada, apesar de suas possíveis vantagens."
+    },
+    {
+      "id": "ig26",
+      "level": "c1",
+      "prompt": "È fondamentale che ogni candidato ___ il modulo.",
+      "options": [
+        "compila",
+        "compili",
+        "compilava"
+      ],
+      "answer": "compili",
+      "pt": "É fundamental que cada candidato preencha o formulário."
+    }
+  ]
+}

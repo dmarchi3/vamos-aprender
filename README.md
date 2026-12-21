@@ -9,6 +9,7 @@ Jogo educativo para praticar **inglês** e **italiano** em sessões de 10 minuto
 - Progressão automática de dificuldade de A1 a C1.
 - Pontuação por tentativas e cronômetro de 10 minutos.
 - Bancos de exercícios independentes em arquivos JSON.
+- Conteúdo A1–B1 voltado a fundamentos e situações cotidianas; B2–C1 com temas adultos, acadêmicos e análise crítica.
 
 ## Estrutura do projeto
 
@@ -32,9 +33,11 @@ Cada arquivo JSON contém um objeto com `language`, `module` e uma lista `questi
 
 | Idioma | Vocabulário | Gramática | Frases | Total |
 |---|---:|---:|---:|---:|
-| Inglês | 38 | 26 | 26 | 90 |
-| Italiano | 38 | 26 | 26 | 90 |
-| **Total** | **76** | **52** | **52** | **180** |
+| Inglês | 54 | 42 | 42 | 138 |
+| Italiano | 54 | 42 | 42 | 138 |
+| **Total** | **108** | **84** | **84** | **276** |
+
+Os bancos de cada idioma possuem 12 questões B2 e 12 questões C1 em cada módulo. Os demais níveis foram preservados.
 
 ## Publicação no GitHub Pages
 
@@ -46,7 +49,7 @@ O projeto é um site estático. Para publicar:
 
 ## Próximas evoluções
 
-- Ampliar a base de vocabulário, gramática e frases por nível CEFR.
+- Ampliar a base de exercícios por nível CEFR.
 - Acrescentar explicações e exemplos contextualizados.
 - Revisão de erros e repetição espaçada.
 - Melhorias de acessibilidade e acompanhamento de progresso.

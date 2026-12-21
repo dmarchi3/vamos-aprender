@@ -313,6 +313,198 @@
       ],
       "answer": "compili",
       "pt": "É fundamental que cada candidato preencha o formulário."
+    },
+    {
+      "id": "ig27",
+      "level": "b2",
+      "prompt": "Se il governo avesse investito prima, oggi le infrastrutture ___ in condizioni migliori.",
+      "options": [
+        "sarebbero",
+        "saranno",
+        "sono state"
+      ],
+      "answer": "sarebbero",
+      "pt": "Se o governo tivesse investido antes, hoje a infraestrutura estaria em melhores condições."
+    },
+    {
+      "id": "ig28",
+      "level": "b2",
+      "prompt": "Il rapporto, ___ è stato pubblicato il mese scorso, analizza le disuguaglianze regionali.",
+      "options": [
+        "che",
+        "cui",
+        "chi"
+      ],
+      "answer": "che",
+      "pt": "O relatório, que foi publicado no mês passado, analisa as desigualdades regionais."
+    },
+    {
+      "id": "ig29",
+      "level": "b2",
+      "prompt": "Quando i ricercatori pubblicheranno i risultati, ___ i dati per due anni.",
+      "options": [
+        "avranno analizzato",
+        "analizzavano",
+        "analizzano"
+      ],
+      "answer": "avranno analizzato",
+      "pt": "Quando os pesquisadores publicarem os resultados, terão analisado os dados por dois anos."
+    },
+    {
+      "id": "ig30",
+      "level": "b2",
+      "prompt": "La nuova politica dovrebbe ___ le emissioni nel prossimo decennio.",
+      "options": [
+        "ridurre",
+        "riducendo",
+        "riduce"
+      ],
+      "answer": "ridurre",
+      "pt": "A nova política deverá reduzir as emissões na próxima década."
+    },
+    {
+      "id": "ig31",
+      "level": "b2",
+      "prompt": "Non solo ___ costosa la proposta, ma è anche difficile da attuare.",
+      "options": [
+        "è",
+        "sia",
+        "essere"
+      ],
+      "answer": "è",
+      "pt": "A proposta não é apenas cara, mas também difícil de implementar."
+    },
+    {
+      "id": "ig32",
+      "level": "b2",
+      "prompt": "La commissione ha raccomandato che l’agenzia ___ le proprie procedure.",
+      "options": [
+        "riveda",
+        "rivede",
+        "rivedeva"
+      ],
+      "answer": "riveda",
+      "pt": "A comissão recomendou que a agência revisasse seus procedimentos."
+    },
+    {
+      "id": "ig33",
+      "level": "b2",
+      "prompt": "Pur ___ prove considerevoli, l’affermazione resta controversa.",
+      "options": [
+        "essendoci",
+        "ci sono",
+        "esserci"
+      ],
+      "answer": "essendoci",
+      "pt": "Apesar de haver evidências consideráveis, a afirmação continua controversa."
+    },
+    {
+      "id": "ig34",
+      "level": "b2",
+      "prompt": "I risultati sarebbero più affidabili se il campione ___.",
+      "options": [
+        "fosse più ampio",
+        "sarà più ampio",
+        "è stato più ampio"
+      ],
+      "answer": "fosse più ampio",
+      "pt": "Os resultados seriam mais confiáveis se a amostra fosse maior."
+    },
+    {
+      "id": "ig35",
+      "level": "c1",
+      "prompt": "Raramente ___ una valutazione così approfondita del problema.",
+      "options": [
+        "il settore ha visto",
+        "ha il settore visto",
+        "il settore vedrà"
+      ],
+      "answer": "il settore ha visto",
+      "pt": "Raramente o setor viu uma avaliação tão aprofundada do problema."
+    },
+    {
+      "id": "ig36",
+      "level": "c1",
+      "prompt": "L’autore considera la correlazione una prova di causalità, ___ è discutibile sul piano metodologico.",
+      "options": [
+        "il che",
+        "che cosa",
+        "dove"
+      ],
+      "answer": "il che",
+      "pt": "O autor considera a correlação uma prova de causalidade, o que é discutível metodologicamente."
+    },
+    {
+      "id": "ig37",
+      "level": "c1",
+      "prompt": "Se le ipotesi fossero state esplicitate, le conclusioni ___ più persuasive.",
+      "options": [
+        "sarebbero potute essere",
+        "saranno",
+        "sono"
+      ],
+      "answer": "sarebbero potute essere",
+      "pt": "Se as hipóteses tivessem sido explicitadas, as conclusões poderiam ter sido mais convincentes."
+    },
+    {
+      "id": "ig38",
+      "level": "c1",
+      "prompt": "La proposta è stata respinta, non perché fosse priva di valore, ___ perché i costi erano stati sottovalutati.",
+      "options": [
+        "bensì",
+        "sebbene",
+        "mentre"
+      ],
+      "answer": "bensì",
+      "pt": "A proposta foi rejeitada não por falta de mérito, mas porque os custos haviam sido subestimados."
+    },
+    {
+      "id": "ig39",
+      "level": "c1",
+      "prompt": "È indispensabile che le prove ___ verificate in modo indipendente.",
+      "options": [
+        "siano",
+        "sono",
+        "erano"
+      ],
+      "answer": "siano",
+      "pt": "É indispensável que as evidências sejam verificadas de forma independente."
+    },
+    {
+      "id": "ig40",
+      "level": "c1",
+      "prompt": "Quanto più il sistema diventa complesso, ___ difficile è prevederne il comportamento.",
+      "options": [
+        "tanto più",
+        "più tanto",
+        "il più"
+      ],
+      "answer": "tanto più",
+      "pt": "Quanto mais complexo o sistema se torna, mais difícil é prever seu comportamento."
+    },
+    {
+      "id": "ig41",
+      "level": "c1",
+      "prompt": "Non appena ___ pubblicati i risultati, sono emerse domande sulla metodologia.",
+      "options": [
+        "sono stati",
+        "saranno",
+        "erano"
+      ],
+      "answer": "sono stati",
+      "pt": "Assim que os resultados foram publicados, surgiram perguntas sobre a metodologia."
+    },
+    {
+      "id": "ig42",
+      "level": "c1",
+      "prompt": "Lo studio propone una spiegazione, ___ i propri limiti.",
+      "options": [
+        "pur riconoscendo",
+        "nonostante riconosce",
+        "mentre riconoscere"
+      ],
+      "answer": "pur riconoscendo",
+      "pt": "O estudo propõe uma explicação, embora reconheça suas próprias limitações."
     }
   ]
 }

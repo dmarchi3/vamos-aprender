@@ -522,7 +522,7 @@ function finishGame(){
   }).join("");
 }
 function init(){
-  state.questions = INLINE_QUESTIONS;
+  // Os bancos são carregados de data/{english|italian} quando o idioma é selecionado.
   document.querySelectorAll(".language-card").forEach(btn=>btn.addEventListener("click",()=>{
     state.language=btn.dataset.language;
     document.querySelectorAll(".language-card").forEach(card=>{

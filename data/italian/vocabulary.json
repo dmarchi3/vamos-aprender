@@ -267,6 +267,118 @@
       "word": "conseguenza",
       "emoji": "🔗",
       "pt": "consequência"
+    },
+    {
+      "level": "b2",
+      "word": "crescita economica",
+      "emoji": "📈",
+      "pt": "crescimento econômico",
+      "id": "iv39"
+    },
+    {
+      "level": "b2",
+      "word": "spesa pubblica",
+      "emoji": "🏛️",
+      "pt": "despesa pública",
+      "id": "iv40"
+    },
+    {
+      "level": "b2",
+      "word": "energia rinnovabile",
+      "emoji": "🌱",
+      "pt": "energia renovável",
+      "id": "iv41"
+    },
+    {
+      "level": "b2",
+      "word": "protezione dei dati",
+      "emoji": "🔐",
+      "pt": "proteção de dados",
+      "id": "iv42"
+    },
+    {
+      "level": "b2",
+      "word": "mercato del lavoro",
+      "emoji": "💼",
+      "pt": "mercado de trabalho",
+      "id": "iv43"
+    },
+    {
+      "level": "b2",
+      "word": "disuguaglianza dei redditi",
+      "emoji": "⚖️",
+      "pt": "desigualdade de renda",
+      "id": "iv44"
+    },
+    {
+      "level": "b2",
+      "word": "prove scientifiche",
+      "emoji": "🔬",
+      "pt": "evidências científicas",
+      "id": "iv45"
+    },
+    {
+      "level": "b2",
+      "word": "catena di approvvigionamento",
+      "emoji": "🚚",
+      "pt": "cadeia de abastecimento",
+      "id": "iv46"
+    },
+    {
+      "level": "c1",
+      "word": "costo opportunità",
+      "emoji": "💱",
+      "pt": "custo de oportunidade",
+      "id": "iv47"
+    },
+    {
+      "level": "c1",
+      "word": "quadro istituzionale",
+      "emoji": "🏛️",
+      "pt": "arcabouço institucional",
+      "id": "iv48"
+    },
+    {
+      "level": "c1",
+      "word": "approccio metodologico",
+      "emoji": "📚",
+      "pt": "abordagem metodológica",
+      "id": "iv49"
+    },
+    {
+      "level": "c1",
+      "word": "vigilanza normativa",
+      "emoji": "🧭",
+      "pt": "supervisão regulatória",
+      "id": "iv50"
+    },
+    {
+      "level": "c1",
+      "word": "scenario geopolitico",
+      "emoji": "🌐",
+      "pt": "cenário geopolítico",
+      "id": "iv51"
+    },
+    {
+      "level": "c1",
+      "word": "distorsione cognitiva",
+      "emoji": "🧠",
+      "pt": "viés cognitivo",
+      "id": "iv52"
+    },
+    {
+      "level": "c1",
+      "word": "risultati empirici",
+      "emoji": "📊",
+      "pt": "resultados empíricos",
+      "id": "iv53"
+    },
+    {
+      "level": "c1",
+      "word": "sviluppo sostenibile",
+      "emoji": "🌍",
+      "pt": "desenvolvimento sustentável",
+      "id": "iv54"
     }
   ]
 }

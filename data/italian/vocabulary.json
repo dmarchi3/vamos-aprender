@@ -1,0 +1,272 @@
+{
+  "language": "it",
+  "module": "vocabulary",
+  "questions": [
+    {
+      "id": "iv01",
+      "level": "a1",
+      "word": "mela",
+      "emoji": "🍎",
+      "pt": "maçã"
+    },
+    {
+      "id": "iv02",
+      "level": "a1",
+      "word": "gatto",
+      "emoji": "🐱",
+      "pt": "gato"
+    },
+    {
+      "id": "iv03",
+      "level": "a1",
+      "word": "cane",
+      "emoji": "🐶",
+      "pt": "cachorro"
+    },
+    {
+      "id": "iv04",
+      "level": "a1",
+      "word": "sole",
+      "emoji": "☀️",
+      "pt": "sol"
+    },
+    {
+      "id": "iv05",
+      "level": "a1",
+      "word": "libro",
+      "emoji": "📘",
+      "pt": "livro"
+    },
+    {
+      "id": "iv06",
+      "level": "a1",
+      "word": "palla",
+      "emoji": "⚽",
+      "pt": "bola"
+    },
+    {
+      "id": "iv07",
+      "level": "a1",
+      "word": "latte",
+      "emoji": "🥛",
+      "pt": "leite"
+    },
+    {
+      "id": "iv08",
+      "level": "a1",
+      "word": "pesce",
+      "emoji": "🐟",
+      "pt": "peixe"
+    },
+    {
+      "id": "iv09",
+      "level": "a1",
+      "word": "casa",
+      "emoji": "🏠",
+      "pt": "casa"
+    },
+    {
+      "id": "iv10",
+      "level": "a1",
+      "word": "albero",
+      "emoji": "🌳",
+      "pt": "árvore"
+    },
+    {
+      "id": "iv11",
+      "level": "a2",
+      "word": "finestra",
+      "emoji": "🪟",
+      "pt": "janela"
+    },
+    {
+      "id": "iv12",
+      "level": "a2",
+      "word": "fiore",
+      "emoji": "🌼",
+      "pt": "flor"
+    },
+    {
+      "id": "iv13",
+      "level": "a2",
+      "word": "coniglio",
+      "emoji": "🐰",
+      "pt": "coelho"
+    },
+    {
+      "id": "iv14",
+      "level": "a2",
+      "word": "pane",
+      "emoji": "🍞",
+      "pt": "pão"
+    },
+    {
+      "id": "iv15",
+      "level": "a2",
+      "word": "scuola",
+      "emoji": "🏫",
+      "pt": "escola"
+    },
+    {
+      "id": "iv16",
+      "level": "a2",
+      "word": "nuvola",
+      "emoji": "☁️",
+      "pt": "nuvem"
+    },
+    {
+      "id": "iv17",
+      "level": "a2",
+      "word": "giallo",
+      "emoji": "🟡",
+      "pt": "amarelo"
+    },
+    {
+      "id": "iv18",
+      "level": "a2",
+      "word": "sorella",
+      "emoji": "👧",
+      "pt": "irmã"
+    },
+    {
+      "id": "iv19",
+      "level": "a2",
+      "word": "matita",
+      "emoji": "✏️",
+      "pt": "lápis"
+    },
+    {
+      "id": "iv20",
+      "level": "a2",
+      "word": "giardino",
+      "emoji": "🌷",
+      "pt": "jardim"
+    },
+    {
+      "id": "iv21",
+      "level": "b1",
+      "word": "farfalla",
+      "emoji": "🦋",
+      "pt": "borboleta"
+    },
+    {
+      "id": "iv22",
+      "level": "b1",
+      "word": "colazione",
+      "emoji": "🥣",
+      "pt": "café da manhã"
+    },
+    {
+      "id": "iv23",
+      "level": "b1",
+      "word": "elefante",
+      "emoji": "🐘",
+      "pt": "elefante"
+    },
+    {
+      "id": "iv24",
+      "level": "b1",
+      "word": "aereo",
+      "emoji": "✈️",
+      "pt": "avião"
+    },
+    {
+      "id": "iv25",
+      "level": "b1",
+      "word": "arcobaleno",
+      "emoji": "🌈",
+      "pt": "arco-íris"
+    },
+    {
+      "id": "iv26",
+      "level": "b1",
+      "word": "cucina",
+      "emoji": "🍳",
+      "pt": "cozinha"
+    },
+    {
+      "id": "iv27",
+      "level": "b1",
+      "word": "bellissimo",
+      "emoji": "✨",
+      "pt": "muito bonito"
+    },
+    {
+      "id": "iv28",
+      "level": "b1",
+      "word": "compleanno",
+      "emoji": "🎂",
+      "pt": "aniversário"
+    },
+    {
+      "id": "iv29",
+      "level": "b1",
+      "word": "computer",
+      "emoji": "💻",
+      "pt": "computador"
+    },
+    {
+      "id": "iv30",
+      "level": "b1",
+      "word": "montagna",
+      "emoji": "⛰️",
+      "pt": "montanha"
+    },
+    {
+      "id": "iv31",
+      "level": "b2",
+      "word": "traguardo",
+      "emoji": "🏆",
+      "pt": "conquista"
+    },
+    {
+      "id": "iv32",
+      "level": "b2",
+      "word": "ambiente",
+      "emoji": "🌍",
+      "pt": "meio ambiente"
+    },
+    {
+      "id": "iv33",
+      "level": "b2",
+      "word": "opportunità",
+      "emoji": "🚪",
+      "pt": "oportunidade"
+    },
+    {
+      "id": "iv34",
+      "level": "b2",
+      "word": "responsabilità",
+      "emoji": "🧭",
+      "pt": "responsabilidade"
+    },
+    {
+      "id": "iv35",
+      "level": "c1",
+      "word": "perseveranza",
+      "emoji": "🧗",
+      "pt": "perseverança"
+    },
+    {
+      "id": "iv36",
+      "level": "c1",
+      "word": "consapevolezza",
+      "emoji": "💡",
+      "pt": "consciência"
+    },
+    {
+      "id": "iv37",
+      "level": "c1",
+      "word": "sostenibilità",
+      "emoji": "♻️",
+      "pt": "sustentabilidade"
+    },
+    {
+      "id": "iv38",
+      "level": "c1",
+      "word": "conseguenza",
+      "emoji": "🔗",
+      "pt": "consequência"
+    }
+  ]
+}

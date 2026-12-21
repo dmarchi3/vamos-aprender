@@ -1,0 +1,293 @@
+{
+  "language": "en",
+  "module": "grammar",
+  "questions": [
+    {
+      "id": "g01",
+      "level": "a1",
+      "prompt": "What number comes after five?",
+      "instruction": "Choose the next number.",
+      "options": [
+        "Four",
+        "Six",
+        "Seven"
+      ],
+      "answer": "Six"
+    },
+    {
+      "id": "g02",
+      "level": "a1",
+      "prompt": "Which one is a color?",
+      "options": [
+        "Blue",
+        "Book",
+        "Run"
+      ],
+      "answer": "Blue"
+    },
+    {
+      "id": "g03",
+      "level": "a1",
+      "prompt": "Complete: I ___ happy.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "am"
+    },
+    {
+      "id": "g04",
+      "level": "a1",
+      "prompt": "What day comes after Monday?",
+      "options": [
+        "Sunday",
+        "Tuesday",
+        "Friday"
+      ],
+      "answer": "Tuesday"
+    },
+    {
+      "id": "g05",
+      "level": "a1",
+      "prompt": "Choose the plural of “cat”.",
+      "options": [
+        "Cats",
+        "Cates",
+        "Caties"
+      ],
+      "answer": "Cats"
+    },
+    {
+      "id": "g06",
+      "level": "a1",
+      "prompt": "Complete: She ___ my friend.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "is"
+    },
+    {
+      "id": "g07",
+      "level": "a2",
+      "prompt": "Which month comes after January?",
+      "options": [
+        "March",
+        "February",
+        "December"
+      ],
+      "answer": "February"
+    },
+    {
+      "id": "g08",
+      "level": "a2",
+      "prompt": "Choose the correct pronoun: ___ are playing.",
+      "options": [
+        "We",
+        "He",
+        "It"
+      ],
+      "answer": "We"
+    },
+    {
+      "id": "g09",
+      "level": "a2",
+      "prompt": "Complete: They ___ two dogs.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer": "have"
+    },
+    {
+      "id": "g10",
+      "level": "a2",
+      "prompt": "Choose the correct form: He ___ to school.",
+      "options": [
+        "go",
+        "goes",
+        "going"
+      ],
+      "answer": "goes"
+    },
+    {
+      "id": "g11",
+      "level": "a2",
+      "prompt": "How many days are in one week?",
+      "options": [
+        "Five",
+        "Seven",
+        "Ten"
+      ],
+      "answer": "Seven"
+    },
+    {
+      "id": "g12",
+      "level": "a2",
+      "prompt": "Choose the opposite of “big”.",
+      "options": [
+        "Small",
+        "Tall",
+        "Long"
+      ],
+      "answer": "Small"
+    },
+    {
+      "id": "g13",
+      "level": "b1",
+      "prompt": "Complete: Yesterday, I ___ soccer.",
+      "options": [
+        "play",
+        "played",
+        "playing"
+      ],
+      "answer": "played"
+    },
+    {
+      "id": "g14",
+      "level": "b1",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "She don't like milk.",
+        "She doesn't like milk.",
+        "She not like milk."
+      ],
+      "answer": "She doesn't like milk."
+    },
+    {
+      "id": "g15",
+      "level": "b1",
+      "prompt": "Complete: There ___ three books on the desk.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": "are"
+    },
+    {
+      "id": "g16",
+      "level": "b1",
+      "prompt": "Which word is an adjective?",
+      "options": [
+        "Quickly",
+        "Happiness",
+        "Friendly"
+      ],
+      "answer": "Friendly"
+    },
+    {
+      "id": "g17",
+      "level": "b1",
+      "prompt": "Complete: My brother is taller ___ me.",
+      "options": [
+        "than",
+        "then",
+        "that"
+      ],
+      "answer": "than"
+    },
+    {
+      "id": "g18",
+      "level": "b1",
+      "prompt": "Choose the correct question.",
+      "options": [
+        "Where you live?",
+        "Where do you live?",
+        "Where does you live?"
+      ],
+      "answer": "Where do you live?"
+    },
+    {
+      "id": "g19",
+      "level": "b2",
+      "prompt": "If I had more time, I ___ another language.",
+      "options": [
+        "will learn",
+        "would learn",
+        "would have learn"
+      ],
+      "answer": "would learn"
+    },
+    {
+      "id": "g20",
+      "level": "b2",
+      "prompt": "Choose the sentence with the correct passive form.",
+      "options": [
+        "The bridge was built in 1998.",
+        "The bridge built in 1998.",
+        "The bridge has build in 1998."
+      ],
+      "answer": "The bridge was built in 1998."
+    },
+    {
+      "id": "g21",
+      "level": "b2",
+      "prompt": "Complete: By the time we arrived, the film ___.",
+      "options": [
+        "already started",
+        "had already started",
+        "has already start"
+      ],
+      "answer": "had already started"
+    },
+    {
+      "id": "g22",
+      "level": "b2",
+      "prompt": "Choose the correct relative pronoun: The person ___ called you is my teacher.",
+      "options": [
+        "which",
+        "who",
+        "where"
+      ],
+      "answer": "who"
+    },
+    {
+      "id": "g23",
+      "level": "c1",
+      "prompt": "Choose the sentence with the most natural inversion.",
+      "options": [
+        "Rarely I have seen such a view.",
+        "Rarely have I seen such a view.",
+        "Rarely seen I have such a view."
+      ],
+      "answer": "Rarely have I seen such a view."
+    },
+    {
+      "id": "g24",
+      "level": "c1",
+      "prompt": "Complete: Had they informed us earlier, we ___ the arrangements.",
+      "options": [
+        "could change",
+        "could have changed",
+        "will have changed"
+      ],
+      "answer": "could have changed"
+    },
+    {
+      "id": "g25",
+      "level": "c1",
+      "prompt": "Choose the correct expression: The proposal was rejected, ___ its potential benefits.",
+      "options": [
+        "notwithstanding",
+        "although of",
+        "despite of"
+      ],
+      "answer": "notwithstanding"
+    },
+    {
+      "id": "g26",
+      "level": "c1",
+      "prompt": "Complete: It is essential that every applicant ___ the form in full.",
+      "options": [
+        "completes",
+        "complete",
+        "completed"
+      ],
+      "answer": "complete"
+    }
+  ]
+}

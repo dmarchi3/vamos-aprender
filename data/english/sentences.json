@@ -463,6 +463,336 @@
       ],
       "answer": "Taken together, the evidence supports this interpretation, albeit provisionally.",
       "id": "s42"
+    },
+    {
+      "level": "a1",
+      "prompt": "You want to ask someone’s name.",
+      "options": [
+        "What is your name?",
+        "How old is your house?",
+        "Where name you?"
+      ],
+      "answer": "What is your name?",
+      "id": "s43"
+    },
+    {
+      "level": "a1",
+      "prompt": "You need help carrying a bag.",
+      "options": [
+        "Can you help me, please?",
+        "I help you yesterday.",
+        "You can helping?"
+      ],
+      "answer": "Can you help me, please?",
+      "id": "s45"
+    },
+    {
+      "level": "a1",
+      "prompt": "You want to say you are hungry.",
+      "options": [
+        "I am hungry.",
+        "I have hungry.",
+        "I hungry is."
+      ],
+      "answer": "I am hungry.",
+      "id": "s47"
+    },
+    {
+      "level": "a1",
+      "prompt": "You are leaving a shop.",
+      "options": [
+        "Thank you. Goodbye!",
+        "Good night yesterday!",
+        "See you breakfast."
+      ],
+      "answer": "Thank you. Goodbye!",
+      "id": "s49"
+    },
+    {
+      "level": "a1",
+      "prompt": "You want to know the time.",
+      "options": [
+        "What time is it?",
+        "How time it does?",
+        "When clock is?"
+      ],
+      "answer": "What time is it?",
+      "id": "s51"
+    },
+    {
+      "level": "a1",
+      "prompt": "You want to order a sandwich.",
+      "options": [
+        "I’d like a sandwich, please.",
+        "I am sandwich now.",
+        "Give I sandwich yesterday."
+      ],
+      "answer": "I’d like a sandwich, please.",
+      "id": "s53"
+    },
+    {
+      "level": "a2",
+      "prompt": "You need to change a hotel booking.",
+      "options": [
+        "Could I change my reservation?",
+        "I change reservation yesterday?",
+        "Can reservation changing me?"
+      ],
+      "answer": "Could I change my reservation?",
+      "id": "s55"
+    },
+    {
+      "level": "a2",
+      "prompt": "You want to explain why you missed a bus.",
+      "options": [
+        "I missed the bus because I left late.",
+        "I lost the bus because late I.",
+        "I miss bus since tomorrow."
+      ],
+      "answer": "I missed the bus because I left late.",
+      "id": "s57"
+    },
+    {
+      "level": "a2",
+      "prompt": "You are asking for a recommendation.",
+      "options": [
+        "What would you recommend?",
+        "What you recommendation me?",
+        "Which recommend you are?"
+      ],
+      "answer": "What would you recommend?",
+      "id": "s59"
+    },
+    {
+      "level": "a2",
+      "prompt": "You want to describe a recent experience.",
+      "options": [
+        "I have recently started a new course.",
+        "I recently start yesterday course.",
+        "I am recently starting last year."
+      ],
+      "answer": "I have recently started a new course.",
+      "id": "s61"
+    },
+    {
+      "level": "a2",
+      "prompt": "You need to ask someone to repeat information.",
+      "options": [
+        "Could you say that again, please?",
+        "Can you again said that?",
+        "Repeat you this now yesterday?"
+      ],
+      "answer": "Could you say that again, please?",
+      "id": "s63"
+    },
+    {
+      "level": "a2",
+      "prompt": "You want to compare two options.",
+      "options": [
+        "This option is less expensive than the other one.",
+        "This option is more cheap that one.",
+        "This is least expensive than."
+      ],
+      "answer": "This option is less expensive than the other one.",
+      "id": "s65"
+    },
+    {
+      "level": "b1",
+      "prompt": "You want to explain a change in your priorities.",
+      "options": [
+        "My priorities have shifted over the past few years.",
+        "My priorities shifted since years ago.",
+        "My priority has shift in years."
+      ],
+      "answer": "My priorities have shifted over the past few years.",
+      "id": "s67"
+    },
+    {
+      "level": "b1",
+      "prompt": "You are proposing a practical solution.",
+      "options": [
+        "One possible solution would be to extend the deadline.",
+        "One solution would extending deadline yesterday.",
+        "A solution is to extended the deadline."
+      ],
+      "answer": "One possible solution would be to extend the deadline.",
+      "id": "s69"
+    },
+    {
+      "level": "b1",
+      "prompt": "You want to acknowledge a mistake professionally.",
+      "options": [
+        "I take responsibility for the oversight.",
+        "I make responsible about the oversight.",
+        "I am responsibility for mistake."
+      ],
+      "answer": "I take responsibility for the oversight.",
+      "id": "s71"
+    },
+    {
+      "level": "b1",
+      "prompt": "You are describing a trend without claiming certainty.",
+      "options": [
+        "The figures appear to indicate a gradual increase.",
+        "The figures prove a gradual increase always.",
+        "The figures are indicating increase yesterday."
+      ],
+      "answer": "The figures appear to indicate a gradual increase.",
+      "id": "s73"
+    },
+    {
+      "level": "b1",
+      "prompt": "You want to ask for constructive feedback.",
+      "options": [
+        "I would appreciate your feedback on this draft.",
+        "I appreciate you feedback in this draft?",
+        "I want feedback you draft."
+      ],
+      "answer": "I would appreciate your feedback on this draft.",
+      "id": "s75"
+    },
+    {
+      "level": "b1",
+      "prompt": "You are explaining a decision.",
+      "options": [
+        "I chose this approach because it was more practical.",
+        "I chose this approach because practical more.",
+        "I choose this approach since it is practical yesterday."
+      ],
+      "answer": "I chose this approach because it was more practical.",
+      "id": "s77"
+    },
+    {
+      "level": "b2",
+      "prompt": "You are discussing public spending priorities.",
+      "options": [
+        "Public expenditure should be assessed against clearly defined social objectives.",
+        "Public spending is good because it is spending.",
+        "The budget has no relation to public priorities."
+      ],
+      "answer": "Public expenditure should be assessed against clearly defined social objectives.",
+      "id": "s79"
+    },
+    {
+      "level": "b2",
+      "prompt": "You want to describe a trade-off in environmental policy.",
+      "options": [
+        "The measure may reduce emissions, albeit at a substantial short-term cost.",
+        "The measure reduces emissions without any possible cost.",
+        "The environment is a trade of policy."
+      ],
+      "answer": "The measure may reduce emissions, albeit at a substantial short-term cost.",
+      "id": "s81"
+    },
+    {
+      "level": "b2",
+      "prompt": "You are evaluating a source in an academic paper.",
+      "options": [
+        "The source is relevant, although its methodology requires closer examination.",
+        "The source is relevant because it agrees with me.",
+        "The source must be true because it is recent."
+      ],
+      "answer": "The source is relevant, although its methodology requires closer examination.",
+      "id": "s83"
+    },
+    {
+      "level": "b2",
+      "prompt": "You want to discuss digital privacy.",
+      "options": [
+        "Effective data protection requires both robust safeguards and institutional accountability.",
+        "Privacy is only a matter of hiding information.",
+        "Data protection means collecting every available detail."
+      ],
+      "answer": "Effective data protection requires both robust safeguards and institutional accountability.",
+      "id": "s85"
+    },
+    {
+      "level": "b2",
+      "prompt": "You are explaining an economic incentive.",
+      "options": [
+        "The tax credit is intended to encourage investment in cleaner technologies.",
+        "The tax credit is intended to invest the government.",
+        "The incentive has no effect on behaviour by definition."
+      ],
+      "answer": "The tax credit is intended to encourage investment in cleaner technologies.",
+      "id": "s87"
+    },
+    {
+      "level": "b2",
+      "prompt": "You want to qualify a prediction.",
+      "options": [
+        "Although the outlook remains uncertain, several indicators point to moderate growth.",
+        "The future is certain and all indicators agree.",
+        "Growth is moderate because indicators are points."
+      ],
+      "answer": "Although the outlook remains uncertain, several indicators point to moderate growth.",
+      "id": "s89"
+    },
+    {
+      "level": "c1",
+      "prompt": "You are distinguishing explanation from justification.",
+      "options": [
+        "Explaining why an institution emerged does not, in itself, justify its continued existence.",
+        "An explanation is always a moral justification.",
+        "Institutions exist, therefore they are justified."
+      ],
+      "answer": "Explaining why an institution emerged does not, in itself, justify its continued existence.",
+      "id": "s91"
+    },
+    {
+      "level": "c1",
+      "prompt": "You are assessing the limits of a dataset.",
+      "options": [
+        "The dataset permits meaningful comparisons, but its coverage remains uneven across regions.",
+        "The dataset contains all possible observations.",
+        "Uneven coverage makes every comparison automatically impossible."
+      ],
+      "answer": "The dataset permits meaningful comparisons, but its coverage remains uneven across regions.",
+      "id": "s93"
+    },
+    {
+      "level": "c1",
+      "prompt": "You want to avoid overstating a causal conclusion.",
+      "options": [
+        "The analysis lends support to the hypothesis without ruling out alternative mechanisms.",
+        "The analysis proves the hypothesis beyond all conceivable doubt.",
+        "The hypothesis is true because the analysis is long."
+      ],
+      "answer": "The analysis lends support to the hypothesis without ruling out alternative mechanisms.",
+      "id": "s95"
+    },
+    {
+      "level": "c1",
+      "prompt": "You are discussing the role of institutions in development.",
+      "options": [
+        "Institutional arrangements shape incentives, while their effects depend on historical and social contexts.",
+        "Institutions always produce identical outcomes everywhere.",
+        "Development occurs independently of social arrangements."
+      ],
+      "answer": "Institutional arrangements shape incentives, while their effects depend on historical and social contexts.",
+      "id": "s97"
+    },
+    {
+      "level": "c1",
+      "prompt": "You want to introduce a qualification in a formal argument.",
+      "options": [
+        "This conclusion holds provided that the underlying assumptions remain valid.",
+        "This conclusion is true even if every assumption fails.",
+        "This conclusion holds because assumptions are unnecessary."
+      ],
+      "answer": "This conclusion holds provided that the underlying assumptions remain valid.",
+      "id": "s99"
+    },
+    {
+      "level": "c1",
+      "prompt": "You are comparing two interpretations of the same evidence.",
+      "options": [
+        "The disagreement concerns less the available evidence than the framework through which it is interpreted.",
+        "The disagreement exists because evidence cannot be interpreted.",
+        "Both interpretations must be identical."
+      ],
+      "answer": "The disagreement concerns less the available evidence than the framework through which it is interpreted.",
+      "id": "s101"
     }
   ]
 }

@@ -865,6 +865,366 @@
       "answer": "Il disaccordo riguarda meno le prove disponibili che il quadro attraverso cui vengono interpretate.",
       "pt": "Você compara duas interpretações das mesmas evidências.",
       "id": "is101"
+    },
+    {
+      "id": "is102",
+      "level": "a1",
+      "prompt": "Vuoi chiedere dove si trova la stazione.",
+      "options": [
+        "Scusi, dov’è la stazione?",
+        "Io stazione dove ieri?",
+        "Dove è tu stazione?"
+      ],
+      "answer": "Scusi, dov’è la stazione?",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is103",
+      "level": "a1",
+      "prompt": "Stai presentando tua sorella.",
+      "options": [
+        "Questa è mia sorella, Laura.",
+        "Lei sorella sono io.",
+        "Mia sorella nome è Laura."
+      ],
+      "answer": "Questa è mia sorella, Laura.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is104",
+      "level": "a1",
+      "prompt": "Devi dire che hai freddo.",
+      "options": [
+        "Ho freddo.",
+        "Sono freddo.",
+        "Io freddo è."
+      ],
+      "answer": "Ho freddo.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is105",
+      "level": "a1",
+      "prompt": "Vuoi chiedere un bicchiere d’acqua.",
+      "options": [
+        "Potrei avere un bicchiere d’acqua, per favore?",
+        "Voglio acqua bicchiere ieri.",
+        "Puoi a me acqua?"
+      ],
+      "answer": "Potrei avere un bicchiere d’acqua, per favore?",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is106",
+      "level": "a1",
+      "prompt": "Dici a che ora ti svegli.",
+      "options": [
+        "Mi sveglio alle sette.",
+        "Io sveglia sette ieri.",
+        "Mi sveglia a sette."
+      ],
+      "answer": "Mi sveglio alle sette.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is107",
+      "level": "a1",
+      "prompt": "Vuoi dire che le scarpe sono tue.",
+      "options": [
+        "Queste scarpe sono mie.",
+        "Queste scarpe è mia.",
+        "Questa scarpe sono me."
+      ],
+      "answer": "Queste scarpe sono mie.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is108",
+      "level": "a2",
+      "prompt": "Devi spiegare che il treno era in ritardo.",
+      "options": [
+        "Il treno era in ritardo, quindi sono arrivato tardi.",
+        "Il treno ritarda me ieri arrivare.",
+        "Sono tardi perché treno ritarderà."
+      ],
+      "answer": "Il treno era in ritardo, quindi sono arrivato tardi.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is109",
+      "level": "a2",
+      "prompt": "Vuoi fare una richiesta gentile in albergo.",
+      "options": [
+        "Potrebbe portarmi un altro asciugamano, per favore?",
+        "Porta asciugamano altro adesso.",
+        "Puoi a portare asciugamano?"
+      ],
+      "answer": "Potrebbe portarmi un altro asciugamano, per favore?",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is110",
+      "level": "a2",
+      "prompt": "Descrivi un luogo che hai visitato.",
+      "options": [
+        "Il paese era più tranquillo di quanto immaginassi.",
+        "Il paese tranquillo più aspettavo.",
+        "Il paese era più tranquillo che aspettavo."
+      ],
+      "answer": "Il paese era più tranquillo di quanto immaginassi.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is111",
+      "level": "a2",
+      "prompt": "Devi spiegare perché hai perso un appuntamento.",
+      "options": [
+        "Mi dispiace per aver perso l’appuntamento; c’era molto traffico.",
+        "Scusa, perdo appuntamento perché traffico ieri.",
+        "Sono perso l’appuntamento."
+      ],
+      "answer": "Mi dispiace per aver perso l’appuntamento; c’era molto traffico.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is112",
+      "level": "a2",
+      "prompt": "Vuoi chiedere il prezzo.",
+      "options": [
+        "Quanto costa questa giacca?",
+        "Quanti costa questa giacca?",
+        "Che prezzo è costare?"
+      ],
+      "answer": "Quanto costa questa giacca?",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is113",
+      "level": "a2",
+      "prompt": "Proponi un’attività per il fine settimana.",
+      "options": [
+        "Perché non andiamo in bicicletta sabato?",
+        "Perché noi non andare bici sabato?",
+        "Noi andiamo bici perché non sabato?"
+      ],
+      "answer": "Perché non andiamo in bicicletta sabato?",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is114",
+      "level": "b1",
+      "prompt": "Vuoi esprimere un’opinione con cautela.",
+      "options": [
+        "Dal mio punto di vista, la proposta richiede ulteriori discussioni.",
+        "Il mio punto di vista è l’unico possibile.",
+        "Io punto vista proposta discussione."
+      ],
+      "answer": "Dal mio punto di vista, la proposta richiede ulteriori discussioni.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is115",
+      "level": "b1",
+      "prompt": "Spieghi una causa e la sua conseguenza.",
+      "options": [
+        "La strada era chiusa, il che ha causato notevoli ritardi.",
+        "La strada chiusa, quindi ritardi era grande.",
+        "Perché strada chiudere, ritardo."
+      ],
+      "answer": "La strada era chiusa, il che ha causato notevoli ritardi.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is116",
+      "level": "b1",
+      "prompt": "Vuoi dissentire con gentilezza.",
+      "options": [
+        "Capisco il tuo punto di vista, anche se interpreto diversamente le prove.",
+        "Hai torto e non c’è discussione.",
+        "Capisco punto ma prove diverso me."
+      ],
+      "answer": "Capisco il tuo punto di vista, anche se interpreto diversamente le prove.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is117",
+      "level": "b1",
+      "prompt": "Descrivi un cambiamento graduale.",
+      "options": [
+        "Il numero dei visitatori è aumentato costantemente nell’ultimo anno.",
+        "Visitatori aumentato costante da un anno fa.",
+        "Il numero visitatori sono aumenta."
+      ],
+      "answer": "Il numero dei visitatori è aumentato costantemente nell’ultimo anno.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is118",
+      "level": "b1",
+      "prompt": "Devi chiedere un chiarimento.",
+      "options": [
+        "Potresti chiarire che cosa intendi con questa affermazione?",
+        "Puoi spiegare me cosa significa questo?",
+        "Che tu intendi questa frase?"
+      ],
+      "answer": "Potresti chiarire che cosa intendi con questa affermazione?",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is119",
+      "level": "b1",
+      "prompt": "Formuli una raccomandazione pratica.",
+      "options": [
+        "Sarebbe opportuno confrontare prima le opzioni disponibili.",
+        "Noi opportuno confronta opzioni ieri.",
+        "È senso confrontare prima."
+      ],
+      "answer": "Sarebbe opportuno confrontare prima le opzioni disponibili.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is120",
+      "level": "b2",
+      "prompt": "Discuti i limiti di un insieme di dati.",
+      "options": [
+        "Sebbene l’insieme di dati sia ampio, non rileva l’attività economica informale.",
+        "I dati sono numerosi, quindi spiegano tutto.",
+        "L’attività informale non è rilevante per alcuna analisi."
+      ],
+      "answer": "Sebbene l’insieme di dati sia ampio, non rileva l’attività economica informale.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is121",
+      "level": "b2",
+      "prompt": "Vuoi introdurre un’obiezione.",
+      "options": [
+        "Si potrebbe sostenere che la riforma migliori l’efficienza; tuttavia, i suoi effetti distributivi restano incerti.",
+        "La riforma è efficiente perché lo dico io.",
+        "Non è necessario considerare opinioni alternative."
+      ],
+      "answer": "Si potrebbe sostenere che la riforma migliori l’efficienza; tuttavia, i suoi effetti distributivi restano incerti.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is122",
+      "level": "b2",
+      "prompt": "Descrivi un compromesso nella politica pubblica.",
+      "options": [
+        "La misura potrebbe ridurre le emissioni, sebbene comporti un costo significativo nel breve periodo.",
+        "La misura non comporta costi né compromessi.",
+        "Le emissioni sono un costo che non si può discutere."
+      ],
+      "answer": "La misura potrebbe ridurre le emissioni, sebbene comporti un costo significativo nel breve periodo.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is123",
+      "level": "b2",
+      "prompt": "Devi valutare l’affidabilità di una fonte.",
+      "options": [
+        "La fonte è credibile, anche se la metodologia merita un esame più approfondito.",
+        "La fonte è affidabile perché conferma la mia opinione.",
+        "Le fonti recenti sono sempre accurate."
+      ],
+      "answer": "La fonte è credibile, anche se la metodologia merita un esame più approfondito.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is124",
+      "level": "b2",
+      "prompt": "Discuti la responsabilità istituzionale.",
+      "options": [
+        "Una vigilanza efficace richiede procedure trasparenti e responsabilità chiaramente attribuite.",
+        "La vigilanza funziona senza regole o responsabilità.",
+        "Trasparenza significa pubblicare ogni dato privato."
+      ],
+      "answer": "Una vigilanza efficace richiede procedure trasparenti e responsabilità chiaramente attribuite.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is125",
+      "level": "b2",
+      "prompt": "Vuoi esprimere cautela sulla causalità.",
+      "options": [
+        "I risultati suggeriscono un’associazione, ma non dimostrano un rapporto causale.",
+        "I risultati provano la causa senza alcun dubbio.",
+        "Due eventi coincidono, quindi uno causa l’altro."
+      ],
+      "answer": "I risultati suggeriscono un’associazione, ma non dimostrano un rapporto causale.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is126",
+      "level": "c1",
+      "prompt": "Distingui correlazione e causalità.",
+      "options": [
+        "L’associazione osservata è solida, ma non si possono escludere meccanismi causali alternativi.",
+        "La correlazione dimostra automaticamente la causalità.",
+        "Ogni associazione è priva di significato."
+      ],
+      "answer": "L’associazione osservata è solida, ma non si possono escludere meccanismi causali alternativi.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is127",
+      "level": "c1",
+      "prompt": "Valuti un intervento regolatorio.",
+      "options": [
+        "L’intervento dovrebbe essere valutato rispetto agli obiettivi dichiarati e alle conseguenze indesiderate.",
+        "L’intervento ha successo solo perché esiste.",
+        "Le conseguenze indesiderate non contano mai."
+      ],
+      "answer": "L’intervento dovrebbe essere valutato rispetto agli obiettivi dichiarati e alle conseguenze indesiderate.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is128",
+      "level": "c1",
+      "prompt": "Vuoi precisare un’affermazione teorica.",
+      "options": [
+        "Questa interpretazione è plausibile, a condizione che le ipotesi sottostanti siano valide.",
+        "Questa interpretazione è certa in ogni circostanza.",
+        "Le ipotesi non incidono sulle affermazioni teoriche."
+      ],
+      "answer": "Questa interpretazione è plausibile, a condizione che le ipotesi sottostanti siano valide.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is129",
+      "level": "c1",
+      "prompt": "Discuti il cambiamento istituzionale nella storia.",
+      "options": [
+        "Gli esiti istituzionali riflettono sia i vincoli ereditati sia le successive scelte politiche.",
+        "Le istituzioni si sviluppano senza alcuna influenza storica.",
+        "Le scelte politiche non hanno conseguenze istituzionali."
+      ],
+      "answer": "Gli esiti istituzionali riflettono sia i vincoli ereditati sia le successive scelte politiche.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is130",
+      "level": "c1",
+      "prompt": "Presenti un limite metodologico.",
+      "options": [
+        "La strategia di identificazione riduce il bias di selezione, ma non elimina tutte le fonti di endogeneità.",
+        "Il metodo elimina ogni possibile distorsione.",
+        "Un metodo è valido se è complicato."
+      ],
+      "answer": "La strategia di identificazione riduce il bias di selezione, ma non elimina tutte le fonti di endogeneità.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
+    },
+    {
+      "id": "is131",
+      "level": "c1",
+      "prompt": "Confronti spiegazioni concorrenti.",
+      "options": [
+        "Il disaccordo deriva in parte da ipotesi diverse sul comportamento individuale e sugli incentivi istituzionali.",
+        "Le spiegazioni differiscono soltanto nello stile di scrittura.",
+        "Le spiegazioni concorrenti non possono essere confrontate."
+      ],
+      "answer": "Il disaccordo deriva in parte da ipotesi diverse sul comportamento individuale e sugli incentivi istituzionali.",
+      "pt": "Escolha a formulação correta para a situação apresentada."
     }
   ]
 }

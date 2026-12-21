@@ -505,6 +505,366 @@
       ],
       "answer": "Nel complesso, le prove sostengono questa interpretazione, seppure in via provvisoria.",
       "pt": "Você quer concluir um argumento reconhecendo a incerteza."
+    },
+    {
+      "level": "a1",
+      "prompt": "Vuoi chiedere il nome di una persona.",
+      "options": [
+        "Come ti chiami?",
+        "Dove si chiama?",
+        "Che nome hai ieri?"
+      ],
+      "answer": "Come ti chiami?",
+      "pt": "Você quer perguntar o nome de uma pessoa.",
+      "id": "is43"
+    },
+    {
+      "level": "a1",
+      "prompt": "Hai bisogno di aiuto con una borsa.",
+      "options": [
+        "Mi puoi aiutare, per favore?",
+        "Io aiuto ieri borsa.",
+        "Puoi aiutando me?"
+      ],
+      "answer": "Mi puoi aiutare, per favore?",
+      "pt": "Você precisa de ajuda com uma bolsa.",
+      "id": "is45"
+    },
+    {
+      "level": "a1",
+      "prompt": "Vuoi dire che hai fame.",
+      "options": [
+        "Ho fame.",
+        "Sono fame.",
+        "Io fame è."
+      ],
+      "answer": "Ho fame.",
+      "pt": "Você quer dizer que está com fome.",
+      "id": "is47"
+    },
+    {
+      "level": "a1",
+      "prompt": "Stai uscendo da un negozio.",
+      "options": [
+        "Grazie. Arrivederci!",
+        "Buonanotte ieri!",
+        "Ci vediamo colazione."
+      ],
+      "answer": "Grazie. Arrivederci!",
+      "pt": "Você está saindo de uma loja.",
+      "id": "is49"
+    },
+    {
+      "level": "a1",
+      "prompt": "Vuoi sapere che ore sono.",
+      "options": [
+        "Che ore sono?",
+        "Come ora fa?",
+        "Quando è orologio?"
+      ],
+      "answer": "Che ore sono?",
+      "pt": "Você quer saber que horas são.",
+      "id": "is51"
+    },
+    {
+      "level": "a1",
+      "prompt": "Vuoi ordinare un panino.",
+      "options": [
+        "Vorrei un panino, per favore.",
+        "Sono panino adesso.",
+        "Dare io panino ieri."
+      ],
+      "answer": "Vorrei un panino, per favore.",
+      "pt": "Você quer pedir um sanduíche.",
+      "id": "is53"
+    },
+    {
+      "level": "a2",
+      "prompt": "Devi modificare una prenotazione alberghiera.",
+      "options": [
+        "Potrei modificare la prenotazione?",
+        "Io modifico prenotazione ieri?",
+        "Può prenotazione cambiando?"
+      ],
+      "answer": "Potrei modificare la prenotazione?",
+      "pt": "Você precisa alterar uma reserva de hotel.",
+      "id": "is55"
+    },
+    {
+      "level": "a2",
+      "prompt": "Vuoi spiegare perché hai perso l’autobus.",
+      "options": [
+        "Ho perso l’autobus perché sono uscito tardi.",
+        "Ho perso autobus perché tardi io.",
+        "Perdo autobus da domani."
+      ],
+      "answer": "Ho perso l’autobus perché sono uscito tardi.",
+      "pt": "Você quer explicar por que perdeu o ônibus.",
+      "id": "is57"
+    },
+    {
+      "level": "a2",
+      "prompt": "Vuoi chiedere un consiglio.",
+      "options": [
+        "Che cosa mi consigli?",
+        "Che consiglio tu me?",
+        "Quale consiglia sei?"
+      ],
+      "answer": "Che cosa mi consigli?",
+      "pt": "Você quer pedir uma recomendação.",
+      "id": "is59"
+    },
+    {
+      "level": "a2",
+      "prompt": "Vuoi descrivere un’esperienza recente.",
+      "options": [
+        "Ho iniziato da poco un nuovo corso.",
+        "Io inizio ieri corso nuovo.",
+        "Sono iniziando l’anno scorso."
+      ],
+      "answer": "Ho iniziato da poco un nuovo corso.",
+      "pt": "Você quer descrever uma experiência recente.",
+      "id": "is61"
+    },
+    {
+      "level": "a2",
+      "prompt": "Devi chiedere a qualcuno di ripetere un’informazione.",
+      "options": [
+        "Potresti ripetere, per favore?",
+        "Puoi ripetuto ancora?",
+        "Ripeti tu questa ieri?"
+      ],
+      "answer": "Potresti ripetere, per favore?",
+      "pt": "Você precisa pedir que alguém repita uma informação.",
+      "id": "is63"
+    },
+    {
+      "level": "a2",
+      "prompt": "Vuoi confrontare due possibilità.",
+      "options": [
+        "Questa opzione è meno costosa dell’altra.",
+        "Questa è più economica di quella?",
+        "Questa è meno caro che l’altra."
+      ],
+      "answer": "Questa opzione è meno costosa dell’altra.",
+      "pt": "Você quer comparar duas opções.",
+      "id": "is65"
+    },
+    {
+      "level": "b1",
+      "prompt": "Vuoi spiegare un cambiamento nelle tue priorità.",
+      "options": [
+        "Le mie priorità sono cambiate negli ultimi anni.",
+        "Le mie priorità cambia da anni.",
+        "La priorità è cambiato ieri."
+      ],
+      "answer": "Le mie priorità sono cambiate negli ultimi anni.",
+      "pt": "Você quer explicar uma mudança nas suas prioridades.",
+      "id": "is67"
+    },
+    {
+      "level": "b1",
+      "prompt": "Proponi una soluzione pratica.",
+      "options": [
+        "Una possibile soluzione sarebbe prorogare la scadenza.",
+        "Una soluzione sarebbe prorogando scadenza ieri.",
+        "La soluzione è prorogato la data."
+      ],
+      "answer": "Una possibile soluzione sarebbe prorogare la scadenza.",
+      "pt": "Você está propondo uma solução prática.",
+      "id": "is69"
+    },
+    {
+      "level": "b1",
+      "prompt": "Vuoi riconoscere professionalmente un errore.",
+      "options": [
+        "Mi assumo la responsabilità della svista.",
+        "Sono responsabile di la svista.",
+        "Faccio responsabilità per errore."
+      ],
+      "answer": "Mi assumo la responsabilità della svista.",
+      "pt": "Você quer reconhecer um erro profissionalmente.",
+      "id": "is71"
+    },
+    {
+      "level": "b1",
+      "prompt": "Descrivi una tendenza senza esprimere certezza.",
+      "options": [
+        "I dati sembrano indicare un aumento graduale.",
+        "I dati provano sempre un aumento.",
+        "I dati sono indicando ieri."
+      ],
+      "answer": "I dati sembrano indicare un aumento graduale.",
+      "pt": "Você descreve uma tendência sem afirmar certeza.",
+      "id": "is73"
+    },
+    {
+      "level": "b1",
+      "prompt": "Vuoi chiedere un parere costruttivo.",
+      "options": [
+        "Apprezzerei un tuo commento su questa bozza.",
+        "Apprezzo tu commento in bozza?",
+        "Voglio parere tu bozza."
+      ],
+      "answer": "Apprezzerei un tuo commento su questa bozza.",
+      "pt": "Você quer pedir uma opinião construtiva.",
+      "id": "is75"
+    },
+    {
+      "level": "b1",
+      "prompt": "Spieghi una decisione.",
+      "options": [
+        "Ho scelto questo approccio perché era più pratico.",
+        "Ho scelto perché pratico più.",
+        "Scelgo ieri questo approccio."
+      ],
+      "answer": "Ho scelto questo approccio perché era più pratico.",
+      "pt": "Você está explicando uma decisão.",
+      "id": "is77"
+    },
+    {
+      "level": "b2",
+      "prompt": "Discuti le priorità della spesa pubblica.",
+      "options": [
+        "La spesa pubblica dovrebbe essere valutata in base a obiettivi sociali chiaramente definiti.",
+        "La spesa pubblica è buona perché si spende.",
+        "Il bilancio non ha rapporto con le priorità."
+      ],
+      "answer": "La spesa pubblica dovrebbe essere valutata in base a obiettivi sociali chiaramente definiti.",
+      "pt": "Você discute prioridades de gasto público.",
+      "id": "is79"
+    },
+    {
+      "level": "b2",
+      "prompt": "Vuoi descrivere un compromesso nella politica ambientale.",
+      "options": [
+        "La misura potrebbe ridurre le emissioni, sebbene comporti costi significativi nel breve periodo.",
+        "La misura riduce le emissioni senza alcun costo possibile.",
+        "L’ambiente è uno scambio politico."
+      ],
+      "answer": "La misura potrebbe ridurre le emissioni, sebbene comporti costi significativi nel breve periodo.",
+      "pt": "Você quer descrever uma compensação na política ambiental.",
+      "id": "is81"
+    },
+    {
+      "level": "b2",
+      "prompt": "Valuti una fonte in un articolo accademico.",
+      "options": [
+        "La fonte è pertinente, anche se la metodologia richiede un esame più approfondito.",
+        "La fonte è valida perché è d’accordo con me.",
+        "La fonte è vera perché è recente."
+      ],
+      "answer": "La fonte è pertinente, anche se la metodologia richiede un esame più approfondito.",
+      "pt": "Você avalia uma fonte em um artigo acadêmico.",
+      "id": "is83"
+    },
+    {
+      "level": "b2",
+      "prompt": "Vuoi discutere la tutela della privacy digitale.",
+      "options": [
+        "Una protezione efficace dei dati richiede garanzie solide e responsabilità istituzionale.",
+        "La privacy consiste soltanto nel nascondere informazioni.",
+        "Proteggere i dati significa raccogliere ogni dettaglio."
+      ],
+      "answer": "Una protezione efficace dei dati richiede garanzie solide e responsabilità istituzionale.",
+      "pt": "Você quer discutir a proteção da privacidade digital.",
+      "id": "is85"
+    },
+    {
+      "level": "b2",
+      "prompt": "Spieghi un incentivo economico.",
+      "options": [
+        "Il credito d’imposta mira a incoraggiare gli investimenti nelle tecnologie pulite.",
+        "Il credito d’imposta investe il governo.",
+        "L’incentivo non influenza mai il comportamento."
+      ],
+      "answer": "Il credito d’imposta mira a incoraggiare gli investimenti nelle tecnologie pulite.",
+      "pt": "Você explica um incentivo econômico.",
+      "id": "is87"
+    },
+    {
+      "level": "b2",
+      "prompt": "Vuoi formulare una previsione prudente.",
+      "options": [
+        "Sebbene le prospettive restino incerte, diversi indicatori suggeriscono una crescita moderata.",
+        "Il futuro è certo e tutti gli indicatori concordano.",
+        "La crescita è moderata perché gli indicatori sono punti."
+      ],
+      "answer": "Sebbene le prospettive restino incerte, diversi indicatori suggeriscono una crescita moderata.",
+      "pt": "Você quer formular uma previsão cautelosa.",
+      "id": "is89"
+    },
+    {
+      "level": "c1",
+      "prompt": "Distingui una spiegazione da una giustificazione.",
+      "options": [
+        "Spiegare l’origine di un’istituzione non significa, di per sé, giustificarne la permanenza.",
+        "Una spiegazione è sempre una giustificazione morale.",
+        "Le istituzioni esistono, quindi sono giustificate."
+      ],
+      "answer": "Spiegare l’origine di un’istituzione non significa, di per sé, giustificarne la permanenza.",
+      "pt": "Você distingue explicação de justificação.",
+      "id": "is91"
+    },
+    {
+      "level": "c1",
+      "prompt": "Valuti i limiti di un insieme di dati.",
+      "options": [
+        "I dati consentono confronti significativi, ma la copertura resta disomogenea tra le regioni.",
+        "I dati contengono tutte le osservazioni possibili.",
+        "Una copertura disomogenea rende automaticamente impossibile ogni confronto."
+      ],
+      "answer": "I dati consentono confronti significativi, ma la copertura resta disomogenea tra le regioni.",
+      "pt": "Você avalia os limites de um conjunto de dados.",
+      "id": "is93"
+    },
+    {
+      "level": "c1",
+      "prompt": "Vuoi evitare di esagerare una conclusione causale.",
+      "options": [
+        "L’analisi sostiene l’ipotesi senza escludere meccanismi alternativi.",
+        "L’analisi dimostra l’ipotesi oltre ogni dubbio.",
+        "L’ipotesi è vera perché l’analisi è lunga."
+      ],
+      "answer": "L’analisi sostiene l’ipotesi senza escludere meccanismi alternativi.",
+      "pt": "Você quer evitar exagerar uma conclusão causal.",
+      "id": "is95"
+    },
+    {
+      "level": "c1",
+      "prompt": "Discuti il ruolo delle istituzioni nello sviluppo.",
+      "options": [
+        "Gli assetti istituzionali influenzano gli incentivi, mentre i loro effetti dipendono dai contesti storici e sociali.",
+        "Le istituzioni producono sempre gli stessi risultati ovunque.",
+        "Lo sviluppo avviene indipendentemente dagli assetti sociali."
+      ],
+      "answer": "Gli assetti istituzionali influenzano gli incentivi, mentre i loro effetti dipendono dai contesti storici e sociali.",
+      "pt": "Você discute o papel das instituições no desenvolvimento.",
+      "id": "is97"
+    },
+    {
+      "level": "c1",
+      "prompt": "Vuoi introdurre una precisazione in un argomento formale.",
+      "options": [
+        "Questa conclusione vale a condizione che le ipotesi di fondo restino valide.",
+        "Questa conclusione è vera anche se tutte le ipotesi falliscono.",
+        "Questa conclusione vale perché le ipotesi sono inutili."
+      ],
+      "answer": "Questa conclusione vale a condizione che le ipotesi di fondo restino valide.",
+      "pt": "Você quer introduzir uma ressalva em um argumento formal.",
+      "id": "is99"
+    },
+    {
+      "level": "c1",
+      "prompt": "Confronti due interpretazioni delle stesse prove.",
+      "options": [
+        "Il disaccordo riguarda meno le prove disponibili che il quadro attraverso cui vengono interpretate.",
+        "Il disaccordo esiste perché le prove non si possono interpretare.",
+        "Le due interpretazioni devono essere identiche."
+      ],
+      "answer": "Il disaccordo riguarda meno le prove disponibili che il quadro attraverso cui vengono interpretate.",
+      "pt": "Você compara duas interpretações das mesmas evidências.",
+      "id": "is101"
     }
   ]
 }

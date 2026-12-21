@@ -505,6 +505,366 @@
       ],
       "answer": "pur riconoscendo",
       "pt": "O estudo propõe uma explicação, embora reconheça suas próprias limitações."
+    },
+    {
+      "level": "a1",
+      "prompt": "Maria ___ una studentessa.",
+      "options": [
+        "è",
+        "sono",
+        "sei"
+      ],
+      "answer": "è",
+      "pt": "Maria é estudante.",
+      "id": "ig43"
+    },
+    {
+      "level": "a1",
+      "prompt": "Noi ___ due fratelli.",
+      "options": [
+        "ha",
+        "abbiamo",
+        "avete"
+      ],
+      "answer": "abbiamo",
+      "pt": "Nós temos dois irmãos.",
+      "id": "ig45"
+    },
+    {
+      "level": "a1",
+      "prompt": "C’è ___ libro sul tavolo.",
+      "options": [
+        "un",
+        "una",
+        "uno"
+      ],
+      "answer": "un",
+      "pt": "Há um livro sobre a mesa.",
+      "id": "ig47"
+    },
+    {
+      "level": "a1",
+      "prompt": "Lui ___ al lavoro ogni giorno.",
+      "options": [
+        "vado",
+        "va",
+        "andiamo"
+      ],
+      "answer": "va",
+      "pt": "Ele vai ao trabalho todos os dias.",
+      "id": "ig49"
+    },
+    {
+      "level": "a1",
+      "prompt": "Voi ___ la colazione alle otto.",
+      "options": [
+        "fate",
+        "fa",
+        "faccio"
+      ],
+      "answer": "fate",
+      "pt": "Vocês tomam café da manhã às oito.",
+      "id": "ig51"
+    },
+    {
+      "level": "a1",
+      "prompt": "Vorrei ___ arancia.",
+      "options": [
+        "un",
+        "una",
+        "uno"
+      ],
+      "answer": "un",
+      "pt": "Eu gostaria de uma laranja.",
+      "id": "ig53"
+    },
+    {
+      "level": "a2",
+      "prompt": "Abito qui ___ tre anni.",
+      "options": [
+        "da",
+        "per",
+        "fa"
+      ],
+      "answer": "da",
+      "pt": "Moro aqui há três anos.",
+      "id": "ig55"
+    },
+    {
+      "level": "a2",
+      "prompt": "Dovresti ___ più acqua.",
+      "options": [
+        "bere",
+        "bevi",
+        "bevuto"
+      ],
+      "answer": "bere",
+      "pt": "Você deveria beber mais água.",
+      "id": "ig57"
+    },
+    {
+      "level": "a2",
+      "prompt": "Questo museo è ___ interessante di quello.",
+      "options": [
+        "più",
+        "molto",
+        "il più"
+      ],
+      "answer": "più",
+      "pt": "Este museu é mais interessante que aquele.",
+      "id": "ig59"
+    },
+    {
+      "level": "a2",
+      "prompt": "Se domani piove, ___ a casa.",
+      "options": [
+        "restiamo",
+        "siamo restati",
+        "restavamo"
+      ],
+      "answer": "restiamo",
+      "pt": "Se chover amanhã, ficaremos em casa.",
+      "id": "ig61"
+    },
+    {
+      "level": "a2",
+      "prompt": "Mi ha chiesto dove ___.",
+      "options": [
+        "abitavo",
+        "abito ieri",
+        "abitare"
+      ],
+      "answer": "abitavo",
+      "pt": "Ele me perguntou onde eu morava.",
+      "id": "ig63"
+    },
+    {
+      "level": "a2",
+      "prompt": "Non ho ___ tempo per finire.",
+      "options": [
+        "molti",
+        "molto",
+        "poche"
+      ],
+      "answer": "molto",
+      "pt": "Não tenho muito tempo para terminar.",
+      "id": "ig65"
+    },
+    {
+      "level": "b1",
+      "prompt": "Vorrei che tu ___ più attenzione.",
+      "options": [
+        "fai",
+        "facessi",
+        "farai"
+      ],
+      "answer": "facessi",
+      "pt": "Eu gostaria que você prestasse mais atenção.",
+      "id": "ig67"
+    },
+    {
+      "level": "b1",
+      "prompt": "Il romanzo ___ da una scrittrice italiana.",
+      "options": [
+        "è stato scritto",
+        "ha scritto",
+        "scriveva stato"
+      ],
+      "answer": "è stato scritto",
+      "pt": "O romance foi escrito por uma escritora italiana.",
+      "id": "ig69"
+    },
+    {
+      "level": "b1",
+      "prompt": "Entro giugno, avremo ___ il progetto.",
+      "options": [
+        "finito",
+        "finire",
+        "finendo"
+      ],
+      "answer": "finito",
+      "pt": "Até junho, teremos terminado o projeto.",
+      "id": "ig71"
+    },
+    {
+      "level": "b1",
+      "prompt": "Pur ___ stanco, ha continuato a lavorare.",
+      "options": [
+        "essendo",
+        "era",
+        "essere"
+      ],
+      "answer": "essendo",
+      "pt": "Embora estivesse cansado, continuou trabalhando.",
+      "id": "ig73"
+    },
+    {
+      "level": "b1",
+      "prompt": "Ha suggerito di ___ la riunione.",
+      "options": [
+        "rimandare",
+        "rimandando",
+        "rimandato"
+      ],
+      "answer": "rimandare",
+      "pt": "Ele sugeriu adiar a reunião.",
+      "id": "ig75"
+    },
+    {
+      "level": "b1",
+      "prompt": "I risultati erano diversi ___ nostre aspettative.",
+      "options": [
+        "dalle",
+        "alle",
+        "con le"
+      ],
+      "answer": "dalle",
+      "pt": "Os resultados eram diferentes das nossas expectativas.",
+      "id": "ig77"
+    },
+    {
+      "level": "b2",
+      "prompt": "Se la proposta fallisse, le conseguenze ___ significative.",
+      "options": [
+        "sarebbero",
+        "saranno state",
+        "sono"
+      ],
+      "answer": "sarebbero",
+      "pt": "Se a proposta fracassasse, as consequências seriam significativas.",
+      "id": "ig79"
+    },
+    {
+      "level": "b2",
+      "prompt": "I dati devono ___ prima della pubblicazione.",
+      "options": [
+        "essere verificati",
+        "verificare",
+        "verificandosi"
+      ],
+      "answer": "essere verificati",
+      "pt": "Os dados devem ser verificados antes da publicação.",
+      "id": "ig81"
+    },
+    {
+      "level": "b2",
+      "prompt": "L’istituzione, ___ ruolo è cambiato, affronta nuove sfide.",
+      "options": [
+        "il cui",
+        "che",
+        "chi"
+      ],
+      "answer": "il cui",
+      "pt": "A instituição, cujo papel mudou, enfrenta novos desafios.",
+      "id": "ig83"
+    },
+    {
+      "level": "b2",
+      "prompt": "È ora che i responsabili ___ il problema.",
+      "options": [
+        "affrontino",
+        "affrontano",
+        "affronteranno"
+      ],
+      "answer": "affrontino",
+      "pt": "Está na hora de os responsáveis enfrentarem o problema.",
+      "id": "ig85"
+    },
+    {
+      "level": "b2",
+      "prompt": "È improbabile che i risultati ___ il dibattito.",
+      "options": [
+        "risolvano",
+        "risolvono",
+        "risolvere"
+      ],
+      "answer": "risolvano",
+      "pt": "É improvável que os resultados encerrem o debate.",
+      "id": "ig87"
+    },
+    {
+      "level": "b2",
+      "prompt": "Nonostante ___ obiezioni, la misura è stata approvata.",
+      "options": [
+        "diverse",
+        "di diverse",
+        "diversamente"
+      ],
+      "answer": "diverse",
+      "pt": "Apesar de várias objeções, a medida foi aprovada.",
+      "id": "ig89"
+    },
+    {
+      "level": "c1",
+      "prompt": "Pochi ___ che la riforma avrebbe avuto effetti così ampi.",
+      "options": [
+        "avevano previsto",
+        "hanno prevedere",
+        "prevedono"
+      ],
+      "answer": "avevano previsto",
+      "pt": "Poucos haviam previsto que a reforma teria efeitos tão amplos.",
+      "id": "ig91"
+    },
+    {
+      "level": "c1",
+      "prompt": "Le prove, ___ limitate, sono coerenti con l’ipotesi.",
+      "options": [
+        "seppur",
+        "nonostante",
+        "mentre"
+      ],
+      "answer": "seppur",
+      "pt": "As evidências, embora limitadas, são coerentes com a hipótese.",
+      "id": "ig93"
+    },
+    {
+      "level": "c1",
+      "prompt": "Senza i nuovi dati, l’affermazione ___ indiscussa.",
+      "options": [
+        "sarebbe rimasta",
+        "rimarrà",
+        "rimane"
+      ],
+      "answer": "sarebbe rimasta",
+      "pt": "Sem os novos dados, a afirmação teria permanecido incontestada.",
+      "id": "ig95"
+    },
+    {
+      "level": "c1",
+      "prompt": "La commissione ha insistito affinché i dati ___ verificati.",
+      "options": [
+        "fossero",
+        "sono",
+        "saranno"
+      ],
+      "answer": "fossero",
+      "pt": "A comissão insistiu para que os dados fossem verificados.",
+      "id": "ig97"
+    },
+    {
+      "level": "c1",
+      "prompt": "L’argomento si basa su premesse la cui validità ___ contestata.",
+      "options": [
+        "è",
+        "sono",
+        "abbiano"
+      ],
+      "answer": "è",
+      "pt": "O argumento se baseia em premissas cuja validade é contestada.",
+      "id": "ig99"
+    },
+    {
+      "level": "c1",
+      "prompt": "Tale ___ la forza delle prove che il gruppo ha cambiato posizione.",
+      "options": [
+        "era",
+        "erano",
+        "essere"
+      ],
+      "answer": "era",
+      "pt": "Era tão grande a força das evidências que o grupo mudou de posição.",
+      "id": "ig101"
     }
   ]
 }

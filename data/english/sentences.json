@@ -793,6 +793,336 @@
       ],
       "answer": "The disagreement concerns less the available evidence than the framework through which it is interpreted.",
       "id": "s101"
+    },
+    {
+      "id": "s102",
+      "level": "a1",
+      "prompt": "You want to ask where the library is.",
+      "options": [
+        "Excuse me, where is the library?",
+        "I library where yesterday?",
+        "Where library are you?"
+      ],
+      "answer": "Excuse me, where is the library?"
+    },
+    {
+      "id": "s103",
+      "level": "a1",
+      "prompt": "You are introducing your brother.",
+      "options": [
+        "This is my brother, Daniel.",
+        "He brother is I.",
+        "My brother name are Daniel."
+      ],
+      "answer": "This is my brother, Daniel."
+    },
+    {
+      "id": "s104",
+      "level": "a1",
+      "prompt": "You need to say you are cold.",
+      "options": [
+        "I am cold.",
+        "I have cold.",
+        "I cold is."
+      ],
+      "answer": "I am cold."
+    },
+    {
+      "id": "s105",
+      "level": "a1",
+      "prompt": "You want to ask for a glass of water.",
+      "options": [
+        "Could I have a glass of water, please?",
+        "I want water glass now yesterday.",
+        "Can water to me?"
+      ],
+      "answer": "Could I have a glass of water, please?"
+    },
+    {
+      "id": "s106",
+      "level": "a1",
+      "prompt": "You are saying what time you get up.",
+      "options": [
+        "I get up at seven.",
+        "I getting up seven yesterday.",
+        "I gets up on seven."
+      ],
+      "answer": "I get up at seven."
+    },
+    {
+      "id": "s107",
+      "level": "a1",
+      "prompt": "You want to say that the shoes are yours.",
+      "options": [
+        "These shoes are mine.",
+        "These shoes is my.",
+        "This shoes are me."
+      ],
+      "answer": "These shoes are mine."
+    },
+    {
+      "id": "s108",
+      "level": "a2",
+      "prompt": "You need to explain that the train was delayed.",
+      "options": [
+        "The train was delayed, so I arrived late.",
+        "The train delay me yesterday arriving.",
+        "I late because train will delay."
+      ],
+      "answer": "The train was delayed, so I arrived late."
+    },
+    {
+      "id": "s109",
+      "level": "a2",
+      "prompt": "You want to make a polite request at a hotel.",
+      "options": [
+        "Could you bring another towel, please?",
+        "You bring towel another now.",
+        "Can you to bring a towel?"
+      ],
+      "answer": "Could you bring another towel, please?"
+    },
+    {
+      "id": "s110",
+      "level": "a2",
+      "prompt": "You are describing a place you visited.",
+      "options": [
+        "The town was quieter than I expected.",
+        "The town quietest than expect.",
+        "The town was more quiet that I expected."
+      ],
+      "answer": "The town was quieter than I expected."
+    },
+    {
+      "id": "s111",
+      "level": "a2",
+      "prompt": "You need to explain a missed appointment.",
+      "options": [
+        "I’m sorry I missed the appointment; there was heavy traffic.",
+        "Sorry, I miss appointment because traffic is heavy yesterday.",
+        "I was miss the appointment."
+      ],
+      "answer": "I’m sorry I missed the appointment; there was heavy traffic."
+    },
+    {
+      "id": "s112",
+      "level": "a2",
+      "prompt": "You want to ask about the price.",
+      "options": [
+        "How much does this jacket cost?",
+        "How many cost this jacket?",
+        "What price is cost?"
+      ],
+      "answer": "How much does this jacket cost?"
+    },
+    {
+      "id": "s113",
+      "level": "a2",
+      "prompt": "You are suggesting an activity for the weekend.",
+      "options": [
+        "Why don’t we go cycling on Saturday?",
+        "Why we not going cycle Saturday?",
+        "We go cycling why not Saturday?"
+      ],
+      "answer": "Why don’t we go cycling on Saturday?"
+    },
+    {
+      "id": "s114",
+      "level": "b1",
+      "prompt": "You want to qualify an opinion.",
+      "options": [
+        "From my perspective, the proposal needs further discussion.",
+        "My perspective is the only possible one.",
+        "I perspective proposal discuss more."
+      ],
+      "answer": "From my perspective, the proposal needs further discussion."
+    },
+    {
+      "id": "s115",
+      "level": "b1",
+      "prompt": "You are explaining a cause and its consequence.",
+      "options": [
+        "The road was closed, which caused significant delays.",
+        "The road closed, so delays was significant.",
+        "Because road closing, it is delay."
+      ],
+      "answer": "The road was closed, which caused significant delays."
+    },
+    {
+      "id": "s116",
+      "level": "b1",
+      "prompt": "You want to disagree politely.",
+      "options": [
+        "I see your point, although I interpret the evidence differently.",
+        "You are wrong and no discussion.",
+        "I see point but evidence different me."
+      ],
+      "answer": "I see your point, although I interpret the evidence differently."
+    },
+    {
+      "id": "s117",
+      "level": "b1",
+      "prompt": "You are describing a gradual change.",
+      "options": [
+        "The number of visitors has increased steadily over the past year.",
+        "Visitors increased steady since one year ago.",
+        "The number visitors are increase."
+      ],
+      "answer": "The number of visitors has increased steadily over the past year."
+    },
+    {
+      "id": "s118",
+      "level": "b1",
+      "prompt": "You need to ask for clarification.",
+      "options": [
+        "Could you clarify what you mean by this statement?",
+        "Can you explain me what means this?",
+        "What you mean this statement?"
+      ],
+      "answer": "Could you clarify what you mean by this statement?"
+    },
+    {
+      "id": "s119",
+      "level": "b1",
+      "prompt": "You are making a practical recommendation.",
+      "options": [
+        "It would be sensible to compare the available options first.",
+        "We sensible compare options yesterday.",
+        "It is sense to compare first."
+      ],
+      "answer": "It would be sensible to compare the available options first."
+    },
+    {
+      "id": "s120",
+      "level": "b2",
+      "prompt": "You are discussing the limits of a dataset.",
+      "options": [
+        "Although the dataset is extensive, it does not capture informal economic activity.",
+        "The dataset is large, therefore it explains everything.",
+        "Informal activity is not relevant to any analysis."
+      ],
+      "answer": "Although the dataset is extensive, it does not capture informal economic activity."
+    },
+    {
+      "id": "s121",
+      "level": "b2",
+      "prompt": "You want to introduce a counterargument.",
+      "options": [
+        "One might argue that the reform improves efficiency; however, its distributional effects remain unclear.",
+        "The reform is efficient because I said so.",
+        "There is no reason to consider alternative views."
+      ],
+      "answer": "One might argue that the reform improves efficiency; however, its distributional effects remain unclear."
+    },
+    {
+      "id": "s122",
+      "level": "b2",
+      "prompt": "You are describing a policy trade-off.",
+      "options": [
+        "The measure may reduce emissions, albeit at a considerable short-term cost.",
+        "The measure has no costs and no trade-offs.",
+        "Emissions are a cost that cannot be discussed."
+      ],
+      "answer": "The measure may reduce emissions, albeit at a considerable short-term cost."
+    },
+    {
+      "id": "s123",
+      "level": "b2",
+      "prompt": "You need to assess the reliability of a source.",
+      "options": [
+        "The source is credible, although its methodology warrants closer examination.",
+        "The source is reliable because it confirms my view.",
+        "Recent sources are always accurate."
+      ],
+      "answer": "The source is credible, although its methodology warrants closer examination."
+    },
+    {
+      "id": "s124",
+      "level": "b2",
+      "prompt": "You are discussing institutional accountability.",
+      "options": [
+        "Effective oversight requires transparent procedures and clearly assigned responsibilities.",
+        "Oversight works without rules or responsibilities.",
+        "Transparency means publishing every private record."
+      ],
+      "answer": "Effective oversight requires transparent procedures and clearly assigned responsibilities."
+    },
+    {
+      "id": "s125",
+      "level": "b2",
+      "prompt": "You want to express cautious causality.",
+      "options": [
+        "The findings suggest an association, but they do not establish causation.",
+        "The findings prove the cause beyond doubt.",
+        "Two events happened together, so one caused the other."
+      ],
+      "answer": "The findings suggest an association, but they do not establish causation."
+    },
+    {
+      "id": "s126",
+      "level": "c1",
+      "prompt": "You are distinguishing correlation from causation.",
+      "options": [
+        "The observed association is robust, yet alternative causal mechanisms cannot be ruled out.",
+        "The correlation automatically establishes causation.",
+        "Any association is meaningless."
+      ],
+      "answer": "The observed association is robust, yet alternative causal mechanisms cannot be ruled out."
+    },
+    {
+      "id": "s127",
+      "level": "c1",
+      "prompt": "You are evaluating a regulatory intervention.",
+      "options": [
+        "The intervention should be assessed against its stated objectives and unintended consequences.",
+        "The intervention is successful simply because it exists.",
+        "Unintended consequences never matter."
+      ],
+      "answer": "The intervention should be assessed against its stated objectives and unintended consequences."
+    },
+    {
+      "id": "s128",
+      "level": "c1",
+      "prompt": "You want to qualify a theoretical claim.",
+      "options": [
+        "This interpretation is plausible, provided that its underlying assumptions hold.",
+        "This interpretation is certain under all circumstances.",
+        "Assumptions do not affect theoretical claims."
+      ],
+      "answer": "This interpretation is plausible, provided that its underlying assumptions hold."
+    },
+    {
+      "id": "s129",
+      "level": "c1",
+      "prompt": "You are discussing historical institutional change.",
+      "options": [
+        "Institutional outcomes reflect both inherited constraints and subsequent political choices.",
+        "Institutions develop without any historical influence.",
+        "Political choices have no institutional consequences."
+      ],
+      "answer": "Institutional outcomes reflect both inherited constraints and subsequent political choices."
+    },
+    {
+      "id": "s130",
+      "level": "c1",
+      "prompt": "You are presenting a methodological limitation.",
+      "options": [
+        "The identification strategy mitigates selection bias but does not eliminate all sources of endogeneity.",
+        "The method removes every possible bias.",
+        "A method is valid if it is complicated."
+      ],
+      "answer": "The identification strategy mitigates selection bias but does not eliminate all sources of endogeneity."
+    },
+    {
+      "id": "s131",
+      "level": "c1",
+      "prompt": "You are comparing competing explanations.",
+      "options": [
+        "The disagreement stems partly from divergent assumptions about individual behaviour and institutional incentives.",
+        "The explanations differ only in writing style.",
+        "Competing explanations cannot be compared."
+      ],
+      "answer": "The disagreement stems partly from divergent assumptions about individual behaviour and institutional incentives."
     }
   ]
 }

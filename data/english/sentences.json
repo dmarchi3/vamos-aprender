@@ -287,6 +287,182 @@
         "The decision is balanced on priority competitions."
       ],
       "answer": "The decision reflects a trade-off between competing priorities."
+    },
+    {
+      "level": "b2",
+      "prompt": "You are presenting evidence that a policy has produced mixed results.",
+      "options": [
+        "The evidence suggests that the policy has had mixed outcomes.",
+        "The policy was good in every way, obviously.",
+        "There is no reason to examine the results."
+      ],
+      "answer": "The evidence suggests that the policy has had mixed outcomes.",
+      "id": "s27"
+    },
+    {
+      "level": "b2",
+      "prompt": "You want to explain why a country is investing in renewable energy.",
+      "options": [
+        "The transition may strengthen energy security and reduce emissions.",
+        "Renewable energy is only a fashionable subject.",
+        "The country invests because energy is green."
+      ],
+      "answer": "The transition may strengthen energy security and reduce emissions.",
+      "id": "s28"
+    },
+    {
+      "level": "b2",
+      "prompt": "You need to qualify a conclusion in an academic discussion.",
+      "options": [
+        "These findings should be interpreted with some caution.",
+        "This proves everything beyond any doubt.",
+        "No further evidence could ever matter."
+      ],
+      "answer": "These findings should be interpreted with some caution.",
+      "id": "s29"
+    },
+    {
+      "level": "b2",
+      "prompt": "You want to compare two economic explanations.",
+      "options": [
+        "The first account emphasises incentives, whereas the second focuses on institutions.",
+        "Both accounts are exactly the same in every respect.",
+        "The second explanation is more better."
+      ],
+      "answer": "The first account emphasises incentives, whereas the second focuses on institutions.",
+      "id": "s30"
+    },
+    {
+      "level": "b2",
+      "prompt": "You are discussing the effects of automation on employment.",
+      "options": [
+        "Automation is likely to transform tasks, although its overall employment effects remain debated.",
+        "Automation will certainly eliminate every occupation.",
+        "Employment is not related to technology."
+      ],
+      "answer": "Automation is likely to transform tasks, although its overall employment effects remain debated.",
+      "id": "s31"
+    },
+    {
+      "level": "b2",
+      "prompt": "You want to acknowledge a counterargument in a formal essay.",
+      "options": [
+        "Admittedly, this approach has limitations; nevertheless, it offers important advantages.",
+        "The other side is stupid and irrelevant.",
+        "I do not need to consider objections."
+      ],
+      "answer": "Admittedly, this approach has limitations; nevertheless, it offers important advantages.",
+      "id": "s32"
+    },
+    {
+      "level": "b2",
+      "prompt": "You are explaining the purpose of a research sample.",
+      "options": [
+        "The sample was selected to represent different age groups and income levels.",
+        "The sample was chosen because it looked interesting.",
+        "The sample represents all people automatically."
+      ],
+      "answer": "The sample was selected to represent different age groups and income levels.",
+      "id": "s33"
+    },
+    {
+      "level": "b2",
+      "prompt": "You want to describe a long-term environmental challenge.",
+      "options": [
+        "Addressing biodiversity loss requires coordinated action across sectors.",
+        "Biodiversity will recover without any intervention.",
+        "The issue is too old to deserve attention."
+      ],
+      "answer": "Addressing biodiversity loss requires coordinated action across sectors.",
+      "id": "s34"
+    },
+    {
+      "level": "c1",
+      "prompt": "You are critically evaluating a widely accepted economic theory.",
+      "options": [
+        "Its explanatory power is considerable, although several assumptions warrant closer scrutiny.",
+        "The theory is unquestionably correct in every context.",
+        "The theory is old, so it must be false."
+      ],
+      "answer": "Its explanatory power is considerable, although several assumptions warrant closer scrutiny.",
+      "id": "s35"
+    },
+    {
+      "level": "c1",
+      "prompt": "You want to distinguish empirical findings from normative claims.",
+      "options": [
+        "The data describe observed outcomes; they do not, by themselves, determine what ought to be done.",
+        "The data automatically establish the correct moral position.",
+        "Facts and values are always identical."
+      ],
+      "answer": "The data describe observed outcomes; they do not, by themselves, determine what ought to be done.",
+      "id": "s36"
+    },
+    {
+      "level": "c1",
+      "prompt": "You are discussing unintended consequences of regulation.",
+      "options": [
+        "A comprehensive assessment should account for indirect effects and possible regulatory capture.",
+        "Only the stated objectives matter when evaluating regulation.",
+        "Unintended effects are impossible to anticipate."
+      ],
+      "answer": "A comprehensive assessment should account for indirect effects and possible regulatory capture.",
+      "id": "s37"
+    },
+    {
+      "level": "c1",
+      "prompt": "You need to introduce a limitation in a research paper.",
+      "options": [
+        "Notwithstanding these contributions, the study is constrained by the availability of longitudinal data.",
+        "This study has no limitations whatsoever.",
+        "The data are limited, so the whole subject is meaningless."
+      ],
+      "answer": "Notwithstanding these contributions, the study is constrained by the availability of longitudinal data.",
+      "id": "s38"
+    },
+    {
+      "level": "c1",
+      "prompt": "You are comparing competing interpretations of a historical event.",
+      "options": [
+        "The interpretations differ chiefly in the weight they assign to structural forces and individual agency.",
+        "The interpretations differ because one is written in a longer book.",
+        "There is only one possible way to understand history."
+      ],
+      "answer": "The interpretations differ chiefly in the weight they assign to structural forces and individual agency.",
+      "id": "s39"
+    },
+    {
+      "level": "c1",
+      "prompt": "You want to express a cautious causal claim.",
+      "options": [
+        "The results are consistent with a causal mechanism, but they do not conclusively establish one.",
+        "The results prove the cause without any uncertainty.",
+        "The cause is obvious because the events occurred together."
+      ],
+      "answer": "The results are consistent with a causal mechanism, but they do not conclusively establish one.",
+      "id": "s40"
+    },
+    {
+      "level": "c1",
+      "prompt": "You are discussing institutional change.",
+      "options": [
+        "Institutional reform tends to be path-dependent, reflecting earlier choices and established incentives.",
+        "Institutions change independently of history and incentives.",
+        "Every institutional reform produces identical outcomes."
+      ],
+      "answer": "Institutional reform tends to be path-dependent, reflecting earlier choices and established incentives.",
+      "id": "s41"
+    },
+    {
+      "level": "c1",
+      "prompt": "You want to conclude an argument while recognising uncertainty.",
+      "options": [
+        "Taken together, the evidence supports this interpretation, albeit provisionally.",
+        "This settles the debate permanently.",
+        "There is no need to consider alternative explanations."
+      ],
+      "answer": "Taken together, the evidence supports this interpretation, albeit provisionally.",
+      "id": "s42"
     }
   ]
 }

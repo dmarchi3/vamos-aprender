@@ -33,9 +33,9 @@ Cada arquivo JSON contém um objeto com `language`, `module` e uma lista `questi
 
 | Idioma | Vocabulário | Gramática | Frases | Total |
 |---|---:|---:|---:|---:|
-| Inglês | 84 | 72 | 72 | 228 |
-| Italiano | 84 | 72 | 72 | 228 |
-| **Total** | **168** | **144** | **144** | **456** |
+| Inglês | 119 | 107 | 102 | 328 |
+| Italiano | 119 | 107 | 102 | 328 |
+| **Total** | **238** | **214** | **204** | **656** |
 
 Após o primeiro lote de expansão, cada idioma possui 16 questões A1, 16 A2, 16 B1, 18 B2 e 18 C1 em vocabulário; e 12 questões A1, 12 A2, 12 B1, 18 B2 e 18 C1 em gramática e frases. A expansão até 1.000 questões por idioma será feita em lotes, com revisão de conteúdo e equilíbrio entre níveis e módulos.
 

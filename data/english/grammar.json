@@ -288,6 +288,182 @@
         "completed"
       ],
       "answer": "complete"
+    },
+    {
+      "level": "b2",
+      "prompt": "If the government had invested earlier, the infrastructure ___ in better condition today.",
+      "options": [
+        "would be",
+        "will be",
+        "would have been being"
+      ],
+      "answer": "would be",
+      "id": "g27"
+    },
+    {
+      "level": "b2",
+      "prompt": "The report, ___ was published last month, examines regional inequality.",
+      "options": [
+        "which",
+        "what",
+        "whose"
+      ],
+      "answer": "which",
+      "id": "g28"
+    },
+    {
+      "level": "b2",
+      "prompt": "By the time the researchers publish their findings, they ___ the data for two years.",
+      "options": [
+        "will have analysed",
+        "analyse",
+        "had analysed"
+      ],
+      "answer": "will have analysed",
+      "id": "g29"
+    },
+    {
+      "level": "b2",
+      "prompt": "The new policy is expected ___ emissions over the next decade.",
+      "options": [
+        "to reduce",
+        "reducing",
+        "reduce"
+      ],
+      "answer": "to reduce",
+      "id": "g30"
+    },
+    {
+      "level": "b2",
+      "prompt": "Not only ___ the proposal expensive, but it is also difficult to implement.",
+      "options": [
+        "is",
+        "it is",
+        "does"
+      ],
+      "answer": "is",
+      "id": "g31"
+    },
+    {
+      "level": "b2",
+      "prompt": "The committee recommended that the agency ___ its procedures.",
+      "options": [
+        "review",
+        "reviews",
+        "reviewed"
+      ],
+      "answer": "review",
+      "id": "g32"
+    },
+    {
+      "level": "b2",
+      "prompt": "Despite ___ substantial evidence, the claim remains controversial.",
+      "options": [
+        "there being",
+        "there is",
+        "to be"
+      ],
+      "answer": "there being",
+      "id": "g33"
+    },
+    {
+      "level": "b2",
+      "prompt": "The findings would be more reliable if the sample size ___.",
+      "options": [
+        "were larger",
+        "will be larger",
+        "has been larger"
+      ],
+      "answer": "were larger",
+      "id": "g34"
+    },
+    {
+      "level": "c1",
+      "prompt": "Rarely ___ such a comprehensive assessment of the issue.",
+      "options": [
+        "has the field seen",
+        "the field has seen",
+        "does the field saw"
+      ],
+      "answer": "has the field seen",
+      "id": "g35"
+    },
+    {
+      "level": "c1",
+      "prompt": "The author treats the correlation as evidence of causation, ___ is methodologically questionable.",
+      "options": [
+        "which",
+        "that",
+        "what"
+      ],
+      "answer": "which",
+      "id": "g36"
+    },
+    {
+      "level": "c1",
+      "prompt": "Had the assumptions been made explicit, the conclusions ___ more persuasive.",
+      "options": [
+        "might have been",
+        "will be",
+        "would be"
+      ],
+      "answer": "might have been",
+      "id": "g37"
+    },
+    {
+      "level": "c1",
+      "prompt": "The proposal was rejected, not because it lacked merit, ___ because its costs were underestimated.",
+      "options": [
+        "but",
+        "although",
+        "however"
+      ],
+      "answer": "but",
+      "id": "g38"
+    },
+    {
+      "level": "c1",
+      "prompt": "It is essential that the evidence ___ independently verified.",
+      "options": [
+        "be",
+        "is",
+        "was"
+      ],
+      "answer": "be",
+      "id": "g39"
+    },
+    {
+      "level": "c1",
+      "prompt": "The more complex the system becomes, ___ difficult it is to predict its behaviour.",
+      "options": [
+        "the more",
+        "more",
+        "the most"
+      ],
+      "answer": "the more",
+      "id": "g40"
+    },
+    {
+      "level": "c1",
+      "prompt": "No sooner ___ the findings released than questions arose about the methodology.",
+      "options": [
+        "had been",
+        "were",
+        "have"
+      ],
+      "answer": "had been",
+      "id": "g41"
+    },
+    {
+      "level": "c1",
+      "prompt": "The study offers an explanation ___ its limitations.",
+      "options": [
+        "while acknowledging",
+        "despite acknowledge",
+        "whereas to acknowledge"
+      ],
+      "answer": "while acknowledging",
+      "id": "g42"
     }
   ]
 }

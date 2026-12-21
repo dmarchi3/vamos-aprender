@@ -464,6 +464,336 @@
       ],
       "answer": "while acknowledging",
       "id": "g42"
+    },
+    {
+      "level": "a1",
+      "prompt": "She ___ a student.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "is",
+      "id": "g43"
+    },
+    {
+      "level": "a1",
+      "prompt": "They ___ two dogs.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer": "have",
+      "id": "g45"
+    },
+    {
+      "level": "a1",
+      "prompt": "There ___ a book on the desk.",
+      "options": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": "is",
+      "id": "g47"
+    },
+    {
+      "level": "a1",
+      "prompt": "He ___ to school every day.",
+      "options": [
+        "go",
+        "goes",
+        "going"
+      ],
+      "answer": "goes",
+      "id": "g49"
+    },
+    {
+      "level": "a1",
+      "prompt": "We ___ breakfast at seven.",
+      "options": [
+        "has",
+        "have",
+        "having"
+      ],
+      "answer": "have",
+      "id": "g51"
+    },
+    {
+      "level": "a1",
+      "prompt": "This is ___ orange.",
+      "options": [
+        "a",
+        "an",
+        "the"
+      ],
+      "answer": "an",
+      "id": "g53"
+    },
+    {
+      "level": "a2",
+      "prompt": "I have lived here ___ 2020.",
+      "options": [
+        "for",
+        "since",
+        "during"
+      ],
+      "answer": "since",
+      "id": "g55"
+    },
+    {
+      "level": "a2",
+      "prompt": "You ___ wear a seat belt.",
+      "options": [
+        "should",
+        "might to",
+        "would to"
+      ],
+      "answer": "should",
+      "id": "g57"
+    },
+    {
+      "level": "a2",
+      "prompt": "The museum was ___ than I expected.",
+      "options": [
+        "interesting",
+        "more interesting",
+        "most interesting"
+      ],
+      "answer": "more interesting",
+      "id": "g59"
+    },
+    {
+      "level": "a2",
+      "prompt": "If it rains, we ___ at home.",
+      "options": [
+        "stay",
+        "stayed",
+        "will stay"
+      ],
+      "answer": "will stay",
+      "id": "g61"
+    },
+    {
+      "level": "a2",
+      "prompt": "She asked me where I ___.",
+      "options": [
+        "live",
+        "lived",
+        "am live"
+      ],
+      "answer": "lived",
+      "id": "g63"
+    },
+    {
+      "level": "a2",
+      "prompt": "There isn't ___ information available.",
+      "options": [
+        "many",
+        "much",
+        "few"
+      ],
+      "answer": "much",
+      "id": "g65"
+    },
+    {
+      "level": "b1",
+      "prompt": "I wish I ___ more time to read.",
+      "options": [
+        "have",
+        "had",
+        "will have"
+      ],
+      "answer": "had",
+      "id": "g67"
+    },
+    {
+      "level": "b1",
+      "prompt": "The book ___ by a local journalist.",
+      "options": [
+        "wrote",
+        "was written",
+        "has wrote"
+      ],
+      "answer": "was written",
+      "id": "g69"
+    },
+    {
+      "level": "b1",
+      "prompt": "By next June, they ___ the project.",
+      "options": [
+        "will finish",
+        "will have finished",
+        "finished"
+      ],
+      "answer": "will have finished",
+      "id": "g71"
+    },
+    {
+      "level": "b1",
+      "prompt": "Although ___ tired, she continued working.",
+      "options": [
+        "being",
+        "was",
+        "be"
+      ],
+      "answer": "being",
+      "id": "g73"
+    },
+    {
+      "level": "b1",
+      "prompt": "He suggested ___ the meeting.",
+      "options": [
+        "to postpone",
+        "postponing",
+        "postpone"
+      ],
+      "answer": "postponing",
+      "id": "g75"
+    },
+    {
+      "level": "b1",
+      "prompt": "The results were different ___ our expectations.",
+      "options": [
+        "to",
+        "from",
+        "with"
+      ],
+      "answer": "from",
+      "id": "g77"
+    },
+    {
+      "level": "b2",
+      "prompt": "Were the proposal to fail, the consequences ___ significant.",
+      "options": [
+        "would be",
+        "will have been",
+        "are"
+      ],
+      "answer": "would be",
+      "id": "g79"
+    },
+    {
+      "level": "b2",
+      "prompt": "The data need ___ before publication.",
+      "options": [
+        "to verify",
+        "verifying",
+        "verify"
+      ],
+      "answer": "verifying",
+      "id": "g81"
+    },
+    {
+      "level": "b2",
+      "prompt": "The institution, ___ role has changed, faces new challenges.",
+      "options": [
+        "which",
+        "whose",
+        "who"
+      ],
+      "answer": "whose",
+      "id": "g83"
+    },
+    {
+      "level": "b2",
+      "prompt": "It is high time policymakers ___ the issue.",
+      "options": [
+        "address",
+        "addressed",
+        "will address"
+      ],
+      "answer": "addressed",
+      "id": "g85"
+    },
+    {
+      "level": "b2",
+      "prompt": "The findings are unlikely ___ the debate.",
+      "options": [
+        "to settle",
+        "settling",
+        "settle"
+      ],
+      "answer": "to settle",
+      "id": "g87"
+    },
+    {
+      "level": "b2",
+      "prompt": "Notwithstanding ___ objections, the measure was approved.",
+      "options": [
+        "several",
+        "of several",
+        "several of"
+      ],
+      "answer": "several",
+      "id": "g89"
+    },
+    {
+      "level": "c1",
+      "prompt": "Little ___ that the reform would have such far-reaching effects.",
+      "options": [
+        "did they anticipate",
+        "they anticipated",
+        "they did anticipate"
+      ],
+      "answer": "did they anticipate",
+      "id": "g91"
+    },
+    {
+      "level": "c1",
+      "prompt": "The evidence, ___ limited, is consistent with the hypothesis.",
+      "options": [
+        "albeit",
+        "despite",
+        "whereas"
+      ],
+      "answer": "albeit",
+      "id": "g93"
+    },
+    {
+      "level": "c1",
+      "prompt": "Were it not for the new data, the claim ___ unchallenged.",
+      "options": [
+        "would remain",
+        "will remain",
+        "remains"
+      ],
+      "answer": "would remain",
+      "id": "g95"
+    },
+    {
+      "level": "c1",
+      "prompt": "The committee insisted that the figures ___ independently audited.",
+      "options": [
+        "are",
+        "be",
+        "were"
+      ],
+      "answer": "be",
+      "id": "g97"
+    },
+    {
+      "level": "c1",
+      "prompt": "The argument rests on premises, the validity of ___ is disputed.",
+      "options": [
+        "which",
+        "whose",
+        "whom"
+      ],
+      "answer": "which",
+      "id": "g99"
+    },
+    {
+      "level": "c1",
+      "prompt": "So compelling ___ the evidence that the panel revised its position.",
+      "options": [
+        "was",
+        "were",
+        "is"
+      ],
+      "answer": "was",
+      "id": "g101"
     }
   ]
 }
